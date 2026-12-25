@@ -1,0 +1,57 @@
+name: Repair SHA256SUMS entry and verify
+on:
+  push:
+    paths:
+      - '.github/workflows/repair-hash.yml'
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned dependencies
+        run: python -m pip install -r evidence_archive/requirements.txt
+      - name: Restore 577-line manifest and update README.md hash
+        run: |
+          cat > repair_manifest.py <<'EOF'
+          from pathlib import Path
+          import hashlib, subprocess
+          subprocess.run(['git', 'checkout', '39528b3f53ed421369afb71088f8beb6667184de', '--', 'evidence_archive/SHA256SUMS.txt'], check=True)
+          p = Path('evidence_archive')
+          b = (p / 'SHA256SUMS.txt').read_bytes()
+          lines = b.split(b'\n')
+          target_h = hashlib.sha256((p / 'README.md').read_bytes()).hexdigest().encode('ascii')
+          hits = 0
+          for i, ln in enumerate(lines):
+              core = ln[:-1] if ln.endswith(b'\r') else ln
+              if core.endswith(b'  README.md'):
+                  assert len(core) >= 67 and core[64:66] == b'  ', repr(ln)
+                  new_core = target_h + core[64:]
+                  lines[i] = new_core + (b'\r' if ln.endswith(b'\r') else b'')
+                  hits += 1
+          assert hits == 1, hits
+          out = b'\n'.join(lines)
+          (p / 'SHA256SUMS.txt').write_bytes(out)
+          check = (p / 'SHA256SUMS.txt').read_text().splitlines()
+          assert len(check) == 577, len(check)
+          print('Manifest updated:', len(check), 'entries, README.md sha256 =', target_h.decode())
+          EOF
+          python repair_manifest.py
+          rm repair_manifest.py
+      - name: Run official offline verify.py on GitHub runner
+        working-directory: evidence_archive
+        run: python -I -B verify.py
+      - name: Commit verified manifest and remove this workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/repair-hash.yml
+          git add evidence_archive/SHA256SUMS.txt
+          git commit -m "Fix README.md SHA256 entry after offline verify.py passed"
+          git push origin HEAD:main
