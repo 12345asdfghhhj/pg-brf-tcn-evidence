@@ -1,0 +1,1 @@
+xtensa-esp-elf-gcc.exe (crosstool-NG esp-13.2.0_20250707) 13.2.0

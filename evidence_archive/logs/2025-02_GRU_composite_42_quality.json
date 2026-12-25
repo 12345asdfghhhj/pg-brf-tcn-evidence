@@ -1,0 +1,24 @@
+{
+  "key": "2025-02_GRU_composite_42_quality",
+  "fold": "2025-02",
+  "n": 1523,
+  "seed": 42,
+  "arch": "GRU",
+  "obj": "composite",
+  "label": "quality",
+  "start": "2026-12-20T07:30:06.991209+00:00",
+  "end": "2026-12-20T07:30:15.204016+00:00",
+  "steps": 144,
+  "initial": "d0cc9b0deac8a4968ffb204cae210208fcca9cb78f5666af8cc4587172e9fd61",
+  "order": "020faf2da28369bc1eb539aa8676f9e190f2857e19c256693fe13d09805f81aa",
+  "trained": "6e920f2fb2676c4b36bc2d5f8e8df07a4356e6a2afb0954dd8eab5d4882abf19",
+  "match": null,
+  "train_loss": [
+    0.08145858719944954,
+    0.07799116149544716,
+    0.07658539681384961,
+    0.07435368994871776,
+    0.07307739555835724,
+    0.07215658590818445
+  ]
+}

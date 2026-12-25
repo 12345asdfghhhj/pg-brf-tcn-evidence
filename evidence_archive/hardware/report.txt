@@ -1,0 +1,20 @@
+              seed    pass     n   p50_ms    p95_ms  max_ms  invalid_values
+arch scope                                                                 
+PG8  net_us     42  pooled  1200   7.3200   7.36300   7.392               0
+     full_us    42  pooled  1200   7.7225   7.78600   7.817               0
+GRU  net_us     42  pooled  1200  57.0430  57.22705  57.253               0
+     full_us    42  pooled  1200  57.5680  57.75205  57.778               0
+GRU / PG8 scope
+net_us     7.792760
+full_us    7.454581
+Name: p50_ms, dtype: float64
+model  points   max_abs_pu  mean_abs_pu  time_jumps  time_jumps_strict  zero_mask_changes  zeros_pct  daylight_zeros_pct
+  PG8   19200 3.576279e-07 2.064659e-08           0                  0                  0  52.661458            0.000000
+  GRU   19200 2.980232e-07 1.290430e-08           0                  0                  0  53.239583            0.658492
+            nrmse_pct  peak_ae_kw  peak_time_ae_min     ramp_kw  positive_10_60
+arm                                                                            
+GRU_device  25.166755  264.591223        202.255487  128.015131       13.465372
+GRU_torch   25.166755  264.591244        202.255487  128.015131       13.465372
+PG8_device  26.027829  252.462123        159.563898  129.460277       27.485323
+PG8_torch   26.027829  252.462123        159.563898  129.460277       27.485323
+heap free/min before [348940, 348940] after [348940, 348940] stack free min 14068 invalid scalar count 0

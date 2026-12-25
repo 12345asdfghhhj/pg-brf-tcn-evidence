@@ -1,0 +1,24 @@
+项目,队列或范围,主要结果文件,上游或逐条证据,生成或核对脚本
+Rev7原稿表3至8,历史标签且按原表协议,rev7/Table3_mean.csv 至 Table8.csv,rev7/00至06与09各逐窗CSV及logs/rev7_checks.csv,原Rev7包run.py与logs/old_check.txt
+表5固定预算,BR114两种目标两种标签,results/external_mean.csv,results/external_windows.csv.gz + final_fits.csv,scripts/train_pc.py + score.py
+表5早停及选轮,BR114原始历史对照,rev7/Table5_mean.csv,rev7/01_loss.csv,原Rev7包run.py
+表6持续性,仅BR79共同支持,results/paired.csv,results/BR79_controls.csv + external_windows.csv.gz,scripts/paired_pc.py
+表7及S13,滚动折原参考臂及9对,rev7/Table7.csv + nine_pairs.csv,prior/gate_sensitivity_windows.csv + rolling_timing_9.csv,verify.py
+损失项消融,滚动3折3种子,results/development.csv,results/dev_windows.csv.gz + dev_fits.csv,scripts/train_pc.py + score.py
+表8,澳洲原冻结模型双时标,rev7/Table8.csv,rev7/06_external.csv + prior/AU_panel.csv,原Rev7包run.py
+表9及S9,太阳几何仅时刻与跨段分解,results/solar_only.csv + prior/br_segment.csv,prior/BR114_panel.csv + results/*_decoder_steps.csv.gz,scripts/stages.py + verify.py
+S8,三批CPU独立汇总,rev7/Table4.csv + prior/cpu_session.csv + same_session_cpu.csv,rev7/03_latency.csv + prior/cpu_measurements.csv + same_session_measurements.csv,verify.py
+S10,必要条件与首个最高点,prior/envelope.csv,prior/envelope_windows.csv + results/*_decoder_steps.csv.gz,prior/scripts/envelope.py + verify.py
+S11,澳洲日间误报零和负偏差,results/stages_mean.csv + false_zero_index.csv,results/AU864_decoder_steps.csv.gz,scripts/stages.py
+S12,历史通道与清零标签,prior/br_mask_summary.csv + upstream.csv,prior/br_mask_windows.csv + results/point_audit.csv,prior/scripts/mask.py + scripts/data.py
+标签修订,源训练窗与读数,results/source_windows.csv,results/source_hash.csv + training_hashes.csv + roles.csv + logs/label_lock.json,scripts/data.py
+分组重训,PG8复合原目标五种子,results/factor_mean.csv + extra_pairs.csv,results/factor_windows.csv.gz + mechanism_fits.csv,scripts/isolate.py + extras.py
+澳洲分层,容量及调度标记和辐照代理,results/AU_strata.csv,prior/joint_origin.csv + dispatch_dense_windows.csv,scripts/extras.py
+双正及原定义联合命中,三个支持全网格,results/joint_grid.csv,results/external_windows.csv.gz + *_controls.csv,scripts/paired_pc.py
+配对统计,三组支持按日历周,results/paired.csv + extra_pairs.csv,results/external_windows.csv.gz + *_controls.csv,rev7/paired.py + scripts/paired_pc.py + extras.py
+PC实现核对,原复合种子42,results/host_parity.csv + host_mean.csv,board/host.bin + *.ref + results/device_packets.csv + device_weights.csv,scripts/export.py + device_check.py
+
+S3实测延迟,原标签固定预算复合目标种子42,hardware/replay/latency.csv,hardware/serial.log + measured/device_raw.csv,scripts/device_report.py
+S3实测精度,200输入和严格114窗,hardware/measured/device_mean.csv + device_parity.csv,hardware/replay/vectors.csv.gz + measured/device_windows.csv.gz,scripts/device_check.py + device_report.py
+S3首轮,计时后日志被打断,hardware/first/parsed/first_times.csv,hardware/first/serial.log,scripts/first_capture.py
+S3资源,两模型合并测试应用,hardware/elf_size.txt + idf_size.json,hardware/serial.log + static.txt + compiler.txt,board/main/run.h

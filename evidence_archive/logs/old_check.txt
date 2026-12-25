@@ -1,0 +1,29 @@
+Python 3.11.0 pandas 3.1.1 numpy 2.4.6
+89 retained Rev5 files match the original manifest
+April individual fits: 9 models x 4 sites, max discrepancy from archived score 1.1368683772161603e-13
+April CNN: 51 matched origins, 3972/4000 retained draws. All 9 contrasts, endpoints and seed counts checked.
+same-batch p50 ratio against PG40 10.248681898066783
+Table3 origin rows 2508 arm-seeds by fold 22 issue range 2025-04-19T12:00:00Z 2025-05-08T12:00:00Z
+Table5 origin rows 7410 arm-seeds by fold 65 issue range 2025-04-19T12:00:00Z 2025-05-08T12:00:00Z
+Table6 origin rows 5767 arm-seeds by fold 73 issue range 2025-04-19T12:00:00Z 2025-05-08T12:00:00Z
+drop origin rows 20610 arm-seeds by fold 45 issue range 2024-12-01T12:00:00Z 2025-02-27T12:00:00Z
+uniform origin rows 8244 arm-seeds by fold 18 issue range 2024-12-01T12:00:00Z 2025-02-27T12:00:00Z
+rolling_gru origin rows 16488 arm-seeds by fold 36 issue range 2024-12-01T12:00:00Z 2025-02-27T12:00:00Z
+AU_original origin rows 12960 arm-seeds by fold 15 issue range 2025-09-01T12:00:00Z 2025-10-12T12:00:00Z
+AU_corrected origin rows 12960 arm-seeds by fold 15 issue range 2025-09-01T12:00:00Z 2025-10-12T12:00:00Z
+rolling ramp lower composite 9 of 9
+rolling ramp lower _orig 9 of 9
+paired contrasts 120 ; original contrasts checked 108
+      cohort      reference     delta     lower     upper  p_exact_week_swap  p_holm_primary
+   AU_strict            GRU 18.517702 16.689662 20.422783            0.03125          0.0625
+   AU_strict lag24_fallback 52.984990 49.810215 56.309535            0.03125          0.0625
+AU_corrected            GRU 18.590238 16.827469 20.463123            0.03125          0.0625
+AU_corrected lag24_fallback 52.679707 49.205249 56.581881            0.03125          0.0625
+Matching, unit, seed, block and origin-support checks complete.
+Fixed and selected PG8 composite identical in 570 seed-origin rows. Counted once for persistence.
+Rehashed AU locks, checked temporal ordering, site support, shared rows and role metadata. Raw source inspection is separate.
+Word check: 430 reported numeric cells matched at displayed precision in 15 quantitative tables.
+Selected quoted statistics matched at display precision: 90
+Evidence register: 551 sentence, method, cohort and reference entries.
+Recreated 43 CSV files matching the released outputs.
+Output written to D:\wind3\pg_pc_close_20261220\private\old_rerun

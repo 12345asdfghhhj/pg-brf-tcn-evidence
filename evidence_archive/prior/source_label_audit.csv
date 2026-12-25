@@ -1,0 +1,5 @@
+missing,zero,n,n_sites,no_raw_positive,all_finite,any_day_gap,max_delta,median_raw_peak
+False,False,1807,15,0,1807,0,0.9804856500369787,1.0069940333333334
+False,True,31,13,23,31,0,1.0392564,0.0
+True,False,62,14,0,62,0,1.0368027666565174,0.7679608333333333
+True,True,116,12,55,116,0,1.0416911,0.48617353333333335

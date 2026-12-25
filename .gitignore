@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+.venv311/
+evidence_archive/.venv/
+evidence_archive/.venv311/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# Temporary Visio clean files
+*.tmp_clean
+
+# Regenerated figure raster/vector outputs (pre-generated PDF/VSDX are tracked)
+figures/SVG_Vector/
+figures/EMF_Vector/
+figures/PNG_600dpi/
+figures/TIFF_600dpi/
+figures/work/build_manifest.json

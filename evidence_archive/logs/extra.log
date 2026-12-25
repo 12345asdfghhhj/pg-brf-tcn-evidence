@@ -1,0 +1,17 @@
+         subset                   arm  origins  sites  dates  min_kw   max_kw  positive_pairs  false_zero  peak_pct  time_min  bias_pct  nrmse_pct
+            all     GRU_composite_old      864     32     27 42500.0 254100.0            4065         588    44.762   193.639   -41.584     35.837
+            all GRU_composite_quality      864     32     27 42500.0 254100.0            4065           0    21.366   167.826   -15.014     27.710
+            all     PG8_composite_old      864     32     27 42500.0 254100.0            4065        1033    63.352   200.733   -63.145     43.819
+            all PG8_composite_quality      864     32     27 42500.0 254100.0            4065           0    18.239   174.552   -10.628     29.222
+        no_flag     GRU_composite_old       69     15     25 42500.0 254100.0             285          29    36.735   199.781   -29.077     26.072
+        no_flag GRU_composite_quality       69     15     25 42500.0 254100.0             285           0    19.434   170.257    -6.130     19.542
+        no_flag     PG8_composite_old       69     15     25 42500.0 254100.0             285          46    47.733   170.424   -47.421     30.720
+        no_flag PG8_composite_quality       69     15     25 42500.0 254100.0             285           0    16.445   173.356    -7.113     17.298
+no_flag_proxy10     GRU_composite_old       41     10     19 42500.0 254100.0             155           4    38.702   151.302   -28.047     31.467
+no_flag_proxy10 GRU_composite_quality       41     10     19 42500.0 254100.0             155           0    20.563   183.596    -3.615     21.788
+no_flag_proxy10     PG8_composite_old       41     10     19 42500.0 254100.0             155          11    49.125    93.871   -48.627     37.087
+no_flag_proxy10 PG8_composite_quality       41     10     19 42500.0 254100.0             155           0    15.626   191.419    -4.594     18.809
+cohort                 model   ref   metric   delta   lower   upper  draws_retained  blocks  exact_p_unadjusted
+ AU864 PG8_composite_quality solar time_min 13.3021  9.5583 15.9577            4000       6              0.0312
+ BR114 PG8_composite_quality solar time_min 14.9640  6.3175 23.3512            3987       3              0.2500
+  BR79 PG8_composite_quality solar time_min 13.1800 -0.1659 23.2696            3264       3              0.2500

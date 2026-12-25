@@ -1,0 +1,83 @@
+{
+  "names": [
+    "PG8",
+    "GRU",
+    "Ridge"
+  ],
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+  "start": "2026-12-20T13:52:07+08:00",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "threads": 1,
+  "interop": 1,
+  "python": "3.11.0",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cu130",
+  "sklearn": "1.9.1",
+  "orders": [
+    [
+      "PG8",
+      "GRU",
+      "Ridge"
+    ],
+    [
+      "PG8",
+      "Ridge",
+      "GRU"
+    ],
+    [
+      "GRU",
+      "PG8",
+      "Ridge"
+    ],
+    [
+      "GRU",
+      "Ridge",
+      "PG8"
+    ],
+    [
+      "Ridge",
+      "PG8",
+      "GRU"
+    ],
+    [
+      "Ridge",
+      "GRU",
+      "PG8"
+    ]
+  ],
+  "inputs": 200,
+  "passes": 6,
+  "neural_seed": 42,
+  "warmup": 12,
+  "batch": 1,
+  "models": {
+    "equal_PG8_composite_42.pt": "30c9a55360f43df50f651fffc74544ece0776c55fbb48c09b79461733fcfd052",
+    "equal_GRU_composite_42.pt": "d484bebfe91ec6b32c878c7e20133e261302c6317b6beefa0a7ac990d6e7d374",
+    "april_ridge.joblib": "71af67af34c4c1644b75c7fc84476ad0914829c8b8783f599ca9eacce48147b8"
+  },
+  "input_sha256": "91f4904e72d0c53f32b2bbf07cd36492acd8c41a8618f6f48d9ebe73ae91cd1b",
+  "script_sha256": "546a6a6c8b9b1d8f84b7fb0c3cc63cf03e3f67801fb979f16c2c8a719251a264",
+  "timed": "data slice + per-model feature preparation + evaluation on CPU + projection to daylight and valid power range. Loaded estimators only.",
+  "thread_pools": [
+    [
+      "openblas",
+      1
+    ],
+    [
+      "openmp",
+      1
+    ],
+    [
+      "openmp",
+      1
+    ],
+    [
+      "openmp",
+      1
+    ],
+    [
+      "openblas",
+      1
+    ]
+  ]
+}

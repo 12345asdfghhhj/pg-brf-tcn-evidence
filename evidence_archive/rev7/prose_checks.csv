@@ -1,0 +1,91 @@
+﻿document_paragraph,printed_value,calculated_value,source,selector_or_formula
+M1,"1,348",1348,results/size.csv,pg
+M88,"1,348",1348,results/size.csv,pg
+M1,"6,985",6985,results/size.csv,gru
+M88,"6,985",6985,results/size.csv,gru
+M1,31.84,31.843004079254086,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / delta × -1
+M11,31.84,31.843004079254086,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / delta × -1
+M73,31.84,31.843004079254086,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / delta × -1
+M94,31.84,31.843004079254086,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / delta × -1
+M73,43.64,43.64029761904763,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / lower × -1
+M73,24.15,24.152579836829812,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_time_min / upper × -1
+M73,108.58,108.57530489020428,results/paired.csv,strict114 / equal_PG8_composite - equal_PG8_original / peak_kw / delta × -1
+M73,176.86,176.85772499563888,results/paired.csv,strict114 / equal_GRU_composite - equal_GRU_original / peak_kw / delta × -1
+M73,11.31,11.313469668417213,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_kw / delta × 1
+M73,−25.92,-25.91757818128385,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_kw / lower × 1
+M73,82.74,82.73989094983362,results/paired.csv,strict114 / equal_PG8_composite - equal_GRU_composite / peak_kw / upper × 1
+M74,−7.73,-7.7311313658519225,results/paired.csv,strict114 / feb_PG8_composite - feb_GRU_composite / peak_kw / delta × 1
+M74,−47.56,-47.56056611187574,results/paired.csv,strict114 / feb_PG8_composite - feb_GRU_composite / peak_kw / lower × 1
+M74,64.16,64.1607802772786,results/paired.csv,strict114 / feb_PG8_composite - feb_GRU_composite / peak_kw / upper × 1
+M76,76.02,76.02348396456779,results/paired.csv,clean89 / PG8 - lag24_fallback / peak_kw / delta × 1
+M76,30.69,30.692984838399415,results/paired.csv,clean89 / PG8 - lag24_fallback / peak_kw / lower × 1
+M76,122.08,122.0768168694429,results/paired.csv,clean89 / PG8 - lag24_fallback / peak_kw / upper × 1
+M82,18.59,18.590238425246014,results/paired.csv,AU_corrected / PG8 - GRU / peak_pct / delta × 1
+M82,16.83,16.827469147449165,results/paired.csv,AU_corrected / PG8 - GRU / peak_pct / lower × 1
+M82,20.46,20.46312279743441,results/paired.csv,AU_corrected / PG8 - GRU / peak_pct / upper × 1
+M82,0.0625,0.0625,results/paired.csv,AU_corrected PG8 vs GRU p_holm_primary
+M82,52.68,52.6797069466852,results/paired.csv,AU_corrected / PG8 - lag24_fallback / peak_pct / delta × 1
+M82,49.21,49.20524852244066,results/paired.csv,AU_corrected / PG8 - lag24_fallback / peak_pct / lower × 1
+M82,56.58,56.58188114969239,results/paired.csv,AU_corrected / PG8 - lag24_fallback / peak_pct / upper × 1
+M82,0.0625,0.0625,results/paired.csv,AU_corrected PG8 vs lag24_fallback p_holm_primary
+M1,36.78,36.77602822214527,results/Table7.csv,no_irradiance - PG8 / peak_kw
+M10,36.78,36.77602822214527,results/Table7.csv,no_irradiance - PG8 / peak_kw
+M78,36.78,36.77602822214527,results/Table7.csv,no_irradiance - PG8 / peak_kw
+M94,36.78,36.77602822214527,results/Table7.csv,no_irradiance - PG8 / peak_kw
+M78,1.140,1.1398665180542977,results/Table7.csv,no_irradiance - PG8 / nrmse_pct
+M80,0.348,0.34812456764715627,results/Table7.csv,uniform - PG8 / day_nramp_pct
+M1,10.25,10.248681898066783,results/Table4.csv,CrossUnet_size.p50_ms / PG40.p50_ms
+M66,10.25,10.248681898066783,results/Table4.csv,CrossUnet_size.p50_ms / PG40.p50_ms
+M94,10.25,10.248681898066783,results/Table4.csv,CrossUnet_size.p50_ms / PG40.p50_ms
+M66,11.88,11.88081494057725,results/Table4.csv,CrossUnet_size.p50_ms / PG8.p50_ms
+M66,0.5890,0.589,results/Table4.csv,PG8.p50_ms
+M12,0.6828,0.6828000000000001,results/Table4.csv,PG40.p50_ms
+M66,0.6828,0.6828000000000001,results/Table4.csv,PG40.p50_ms
+M12,6.9978,6.9978,results/Table4.csv,CrossUnet_size.p50_ms
+M66,6.9978,6.9978,results/Table4.csv,CrossUnet_size.p50_ms
+M72,27.653,27.653439012598025,results/April51_blocks.csv,day_nrmse / PG40
+M72,27.564,27.563598497374986,results/April51_blocks.csv,day_nrmse / CNN
+M72,0.090,0.08984051522303305,results/April51_blocks.csv,day_nrmse / delta magnitude
+M72,−0.21,-0.2056559173527045,results/April51_blocks.csv,day_nrmse / lower
+M72,0.34,0.34019295527334625,results/April51_blocks.csv,day_nrmse / upper
+M72,124.02,124.02165068145851,results/April51_blocks.csv,peak_mae_kw / delta magnitude
+M72,−191.02,-191.01530510838296,results/April51_blocks.csv,peak_mae_kw / lower
+M72,−10.80,-10.804234455112635,results/April51_blocks.csv,peak_mae_kw / upper
+M72,5.22,5.21787165150692,results/April51_blocks.csv,all_ramp_mae_kw / delta magnitude
+M72,2.93,2.9268619066195924,results/April51_blocks.csv,all_ramp_mae_kw / lower
+M72,7.44,7.435087191851733,results/April51_blocks.csv,all_ramp_mae_kw / upper
+M72,14.27,14.274449202758017,results/April51_blocks.csv,peak_timing_min / delta magnitude
+M72,−19.68,-19.676470588235283,results/April51_blocks.csv,peak_timing_min / lower
+M72,−5.52,-5.524111519607848,results/April51_blocks.csv,peak_timing_min / upper
+M1,280.70,280.6991080519332,results/Table5_mean.csv,equal_PG8_composite / peak_kw
+M1,27.59,27.587989543592794,results/Table5_mean.csv,equal_PG8_composite / nrmse_pct
+M1,269.39,269.385638383516,results/Table5_mean.csv,equal_GRU_composite / peak_kw
+M1,26.07,26.07164304900278,results/Table5_mean.csv,equal_GRU_composite / nrmse_pct
+M1,153.44,153.43690072451133,results/Table6_mean.csv,lag24_fallback / peak_kw
+M1,229.46,229.4603846890791,results/Table6_mean.csv,PG8 / peak_kw
+M59,142.00,142.0004354567909,results/Table2.csv,primary40 / peak_mae_kw
+M59,175.92,175.91973908412493,results/Table2.csv,primary40 / ramp_mae_kw
+M59,680.89,680.8947084303954,results/Table2.csv,GRU / peak_mae_kw
+M59,168.68,168.68006163879062,results/Table2.csv,GRU / ramp_mae_kw
+M61,27.59,27.587992058257488,results/Table3_mean.csv,PG8 / nrmse_pct
+M61,25.71,25.711942211565834,results/Table3_mean.csv,GRU / nrmse_pct
+M61,26.38,26.375651508762964,results/Table3_mean.csv,Ridge / nrmse_pct
+M82,63.35,63.352150848063914,results/Table8.csv,PG8 / corrected_peak_pct
+M82,44.76,44.7619124228179,results/Table8.csv,GRU / corrected_peak_pct
+M82,10.67,10.672443901378717,results/Table8.csv,lag24_fallback / corrected_peak_pct
+M84,63.34,63.34385407716062,results/Table8.csv,PG8 / original_peak_pct
+M84,63.35,63.352150848063914,results/Table8.csv,PG8 / corrected_peak_pct
+S63,0.696,0.6959500000000001,source/april/Ridge_earlier_batch.json,ridge / p50_p95_cpu_ms / 0
+S63,0.938,0.9375649999999993,source/april/Ridge_earlier_batch.json,ridge / p50_p95_cpu_ms / 1
+M76,553,553,results/audit_counts.csv,BR_lag_changed_day
+S32,553,553,results/audit_counts.csv,BR_lag_changed_day
+S38,42.5,42.5,results/audit_counts.csv,min_MW
+S38,254.1,254.1,results/audit_counts.csv,max_MW
+S43,"165,888",165888,results/audit_counts.csv,weather_cells
+S43,7.99,7.990833333333334,results/audit_counts.csv,margin_h
+S44,"10,370",10370,results/audit_counts.csv,negative_cells
+S44,−0.18,-0.18,results/audit_counts.csv,earliest_negative
+S52,"39,883",39883,results/audit_counts.csv,daylight_steps
+S52,"76,896",76896,results/audit_counts.csv,direct_lag
+S52,"6,048",6048,results/audit_counts.csv,fallback
+S52,"82,944",82944,results/audit_counts.csv,dispatch_points

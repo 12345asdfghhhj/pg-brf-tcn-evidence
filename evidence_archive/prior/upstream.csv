@@ -1,0 +1,5 @@
+group,n,legacy_gate_steps,dayflag_missing_steps,dayflag_missing_at_raw_max,dayflag_zero_steps,dayflag_zero_at_raw_max,poa_nan_steps,poa_nan_at_raw_max,ghi_nan_steps,ghi_nan_at_raw_max,all_met_nan_steps,all_met_nan_at_raw_max,interp_ac_steps,interp_ac_at_raw_max,dc_positive_steps,dc_positive_at_raw_max,median_peak_pu,median_sine_at_raw_max
+all,2016,8039,0,0,8039,220,6700,219,6697,218,6694,217,86,8,8039,1938,1.0000098166666667,0.94374627
+erased,69,3169,0,0,3169,69,3169,69,3169,69,3169,69,10,0,3169,69,0.6150313,0.9481687
+erased_history_missing,61,2839,0,0,2839,61,2839,61,2839,61,2839,61,8,0,2839,61,0.6150169,0.9483996
+erased_history_available,8,330,0,0,330,8,330,8,330,8,330,8,2,0,330,8,0.991470525,0.88571686

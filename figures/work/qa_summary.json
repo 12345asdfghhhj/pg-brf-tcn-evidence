@@ -1,0 +1,355 @@
+{
+  "fig01": {
+    "figure": "Figure 1",
+    "stem": "Fig01_PGBRF_TCN_Architecture",
+    "native_vsdx_shapes": 2681,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      3270
+    ],
+    "print_size_in": [
+      6.3,
+      5.45
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig02": {
+    "figure": "Figure 2",
+    "stem": "Fig02_Reference_Mixing_Bounded_Projection",
+    "native_vsdx_shapes": 217,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2670
+    ],
+    "print_size_in": [
+      6.3,
+      4.45
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig03": {
+    "figure": "Figure 3",
+    "stem": "Fig03_Causal_Information_Availability",
+    "native_vsdx_shapes": 139,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2340
+    ],
+    "print_size_in": [
+      6.3,
+      3.9
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig04": {
+    "figure": "Figure 4",
+    "stem": "Fig04_Cohorts_Rolling_Transfer",
+    "native_vsdx_shapes": 162,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2550
+    ],
+    "print_size_in": [
+      6.3,
+      4.25
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig05": {
+    "figure": "Figure 5",
+    "stem": "Fig05_Pearson_Reference_Correlation",
+    "native_vsdx_shapes": 271,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2040
+    ],
+    "print_size_in": [
+      6.3,
+      3.4
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig06": {
+    "figure": "Figure 6",
+    "stem": "Fig06_SaoPaulo_April_Matched_CNN",
+    "native_vsdx_shapes": 278,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2400
+    ],
+    "print_size_in": [
+      6.3,
+      4.0
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig07": {
+    "figure": "Figure 7",
+    "stem": "Fig07_Training_Histories_Archived",
+    "native_vsdx_shapes": 130,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      1815
+    ],
+    "print_size_in": [
+      6.3,
+      3.025
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig08": {
+    "figure": "Figure 8",
+    "stem": "Fig08_Composite_vs_Original_Objective",
+    "native_vsdx_shapes": 174,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2220
+    ],
+    "print_size_in": [
+      6.3,
+      3.7
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig09": {
+    "figure": "Figure 9",
+    "stem": "Fig09_Rolling_Reference_Ablations",
+    "native_vsdx_shapes": 159,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2460
+    ],
+    "print_size_in": [
+      6.3,
+      4.1
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig10": {
+    "figure": "Figure 10",
+    "stem": "Fig10_Original_Protocol_Multimetric",
+    "native_vsdx_shapes": 223,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      1746
+    ],
+    "print_size_in": [
+      6.3,
+      2.91
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig11": {
+    "figure": "Figure 11",
+    "stem": "Fig11_SharedHistory_79_Origins",
+    "native_vsdx_shapes": 221,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2436
+    ],
+    "print_size_in": [
+      6.3,
+      4.06
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig12": {
+    "figure": "Figure 12",
+    "stem": "Fig12_ESP32S3_Deployment_Parity",
+    "native_vsdx_shapes": 248,
+    "pdf_embedded_raster_images": 1,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-BoldMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2580
+    ],
+    "print_size_in": [
+      6.3,
+      4.3
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig13": {
+    "figure": "Figure 13",
+    "stem": "Fig13_Workstation_CPU_Latency",
+    "native_vsdx_shapes": 143,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      1980
+    ],
+    "print_size_in": [
+      6.3,
+      3.3
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig14": {
+    "figure": "Figure 14",
+    "stem": "Fig14_Australia_Clock_Transfer",
+    "native_vsdx_shapes": 152,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2340
+    ],
+    "print_size_in": [
+      6.3,
+      3.9
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig15": {
+    "figure": "Figure 15",
+    "stem": "Fig15_Brazilian_Label_Restoration",
+    "native_vsdx_shapes": 282,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-BoldItal",
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      3780
+    ],
+    "print_size_in": [
+      6.3,
+      6.3
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "fig16": {
+    "figure": "Figure 16",
+    "stem": "Fig16_Australia_32Plant_Paired_Deltas",
+    "native_vsdx_shapes": 277,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      2280
+    ],
+    "print_size_in": [
+      6.3,
+      3.8
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  },
+  "ga": {
+    "figure": "Graphical Abstract",
+    "stem": "Graphical_Abstract_PG-BRF-TCN",
+    "native_vsdx_shapes": 1764,
+    "pdf_embedded_raster_images": 0,
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "TimesNewRomanPS-ItalicMT",
+      "TimesNewRomanPSMT"
+    ],
+    "png_size_px_at_600dpi": [
+      3780,
+      1490
+    ],
+    "print_size_in": [
+      6.3,
+      2.4818
+    ],
+    "out_of_bounds_shapes": 0,
+    "underscore_text_labels": 0
+  }
+}

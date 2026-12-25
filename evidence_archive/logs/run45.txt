@@ -1,0 +1,10 @@
+final_PG8_composite_45_old True 2026-12-20T07:29:37.517594+00:00
+final_GRU_composite_45_old True 2026-12-20T07:30:22.956890+00:00
+final_PG8_original_45_old True 2026-12-20T07:30:30.566420+00:00
+final_GRU_original_45_old True 2026-12-20T07:31:14.138067+00:00
+final_PG8_composite_45_quality None 2026-12-20T07:31:21.610728+00:00
+final_GRU_composite_45_quality None 2026-12-20T07:32:04.978918+00:00
+final_PG8_original_45_quality None 2026-12-20T07:32:12.094668+00:00
+final_GRU_original_45_quality None 2026-12-20T07:32:54.635699+00:00
+final_PG8_composite_45_broad None 2026-12-20T07:33:02.237280+00:00
+final_GRU_composite_45_broad None 2026-12-20T07:33:49.911296+00:00

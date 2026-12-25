@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "D:\wind3\pg_pc_close_20261220\scripts\train_pc.py", line 55, in <module>
+    for arch in ['PG8','GRU']:fit(t,seed,arch,'composite',label)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wind3\pg_pc_close_20261220\scripts\train_pc.py", line 13, in fit
+    ini=fingerprint(net);opt=torch.optim.AdamW(net.parameters(),lr=.002 if dev else .003,weight_decay=.001);ty=torch.from_numpy(y)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wind3\.venv311\Lib\site-packages\torch\optim\adamw.py", line 35, in __init__
+    super().__init__(
+  File "D:\wind3\.venv311\Lib\site-packages\torch\optim\adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "D:\wind3\.venv311\Lib\site-packages\torch\optim\optimizer.py", line 424, in __init__
+    self.add_param_group(cast(dict[str, Any], param_group))
+  File "D:\wind3\.venv311\Lib\site-packages\torch\_compile.py", line 47, in inner
+    import torch._dynamo
+  File "D:\wind3\.venv311\Lib\site-packages\torch\_dynamo\__init__.py", line 13, in <module>
+    from . import (
+  File "D:\wind3\.venv311\Lib\site-packages\torch\_dynamo\aot_compile.py", line 17, in <module>
+    from torch._dynamo.convert_frame import GraphRuntimeEnv
+  File "D:\wind3\.venv311\Lib\site-packages\torch\_dynamo\convert_frame.py", line 28, in <module>
+    import cProfile
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\cProfile.py", line 22, in <module>
+    run.__doc__ = _pyprofile.run.__doc__
+                  ^^^^^^^^^^^^^^
+AttributeError: module 'profile' has no attribute 'run'

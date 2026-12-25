@@ -1,0 +1,431 @@
+﻿table,body_row,column,row_label,metric,Word,source_value,file,selector,fields,display,input,script_or_function,scope
+T2,1,2,PG-40,Day RMSE (kW),738.91,738.9122789461442,results/Table2.csv,model=primary40,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,1,3,PG-40,Day nRMSE (%),27.16,27.156631209660958,results/Table2.csv,model=primary40,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,1,4,PG-40,Peak MAE (kW),142.00,142.0004354567909,results/Table2.csv,model=primary40,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,1,5,PG-40,Time MAE (min),168.24,168.23906485671193,results/Table2.csv,model=primary40,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,1,6,PG-40,Ramp MAE (kW/15 min),175.92,175.91973908412493,results/Table2.csv,model=primary40,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,2,2,PG-8,Day RMSE (kW),748.42,748.4191271346901,results/Table2.csv,model=secondary8,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,2,3,PG-8,Day nRMSE (%),27.22,27.22319368487842,results/Table2.csv,model=secondary8,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,2,4,PG-8,Peak MAE (kW),241.29,241.2937303631374,results/Table2.csv,model=secondary8,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,2,5,PG-8,Time MAE (min),171.37,171.37207767722472,results/Table2.csv,model=secondary8,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,2,6,PG-8,Ramp MAE (kW/15 min),168.86,168.86315068500528,results/Table2.csv,model=secondary8,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,3,2,"Basis, frozen",Day RMSE (kW),852.57,852.5660961092733,results/Table2.csv,model=R1_fixed,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,3,3,"Basis, frozen",Day nRMSE (%),31.40,31.395832630737452,results/Table2.csv,model=R1_fixed,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,3,4,"Basis, frozen",Peak MAE (kW),854.72,854.7172888087051,results/Table2.csv,model=R1_fixed,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,3,5,"Basis, frozen",Time MAE (min),168.40,168.40026395173453,results/Table2.csv,model=R1_fixed,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,3,6,"Basis, frozen",Ramp MAE (kW/15 min),157.61,157.6052431868962,results/Table2.csv,model=R1_fixed,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,4,2,"Basis, refitted",Day RMSE (kW),870.66,870.6565441401372,results/Table2.csv,model=R1_refit,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,4,3,"Basis, refitted",Day nRMSE (%),32.13,32.12753125244004,results/Table2.csv,model=R1_refit,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,4,4,"Basis, refitted",Peak MAE (kW),869.20,869.2009066512023,results/Table2.csv,model=R1_refit,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,4,5,"Basis, refitted",Time MAE (min),167.31,167.3142911010558,results/Table2.csv,model=R1_refit,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,4,6,"Basis, refitted",Ramp MAE (kW/15 min),158.14,158.14317122150229,results/Table2.csv,model=R1_refit,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,5,2,"Cross-Unet, MSE",Day RMSE (kW),814.91,814.9138039878355,results/Table2.csv,model=CrossUnet,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,5,3,"Cross-Unet, MSE",Day nRMSE (%),29.48,29.48215348013391,results/Table2.csv,model=CrossUnet,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,5,4,"Cross-Unet, MSE",Peak MAE (kW),833.16,833.1575717733936,results/Table2.csv,model=CrossUnet,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,5,5,"Cross-Unet, MSE",Time MAE (min),187.44,187.4396681749623,results/Table2.csv,model=CrossUnet,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,5,6,"Cross-Unet, MSE",Ramp MAE (kW/15 min),172.10,172.10394169877915,results/Table2.csv,model=CrossUnet,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,6,2,"Cross-Unet, composite stop",Day RMSE (kW),804.87,804.870121321774,results/Table2.csv,model=CrossUnet_compES,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,6,3,"Cross-Unet, composite stop",Day nRMSE (%),29.05,29.048428797361208,results/Table2.csv,model=CrossUnet_compES,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,6,4,"Cross-Unet, composite stop",Peak MAE (kW),801.73,801.7345659206295,results/Table2.csv,model=CrossUnet_compES,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,6,5,"Cross-Unet, composite stop",Time MAE (min),168.85,168.84521116138762,results/Table2.csv,model=CrossUnet_compES,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,6,6,"Cross-Unet, composite stop",Ramp MAE (kW/15 min),197.59,197.593668251072,results/Table2.csv,model=CrossUnet_compES,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,7,2,GRU,Day RMSE (kW),817.73,817.7332869629176,results/Table2.csv,model=GRU,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,7,3,GRU,Day nRMSE (%),29.95,29.945163656801967,results/Table2.csv,model=GRU,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,7,4,GRU,Peak MAE (kW),680.89,680.8947084303954,results/Table2.csv,model=GRU,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,7,5,GRU,Time MAE (min),177.07,177.07343514328807,results/Table2.csv,model=GRU,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,7,6,GRU,Ramp MAE (kW/15 min),168.68,168.68006163879062,results/Table2.csv,model=GRU,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,8,2,Ridge,Day RMSE (kW),802.27,802.2738850662193,results/Table2.csv,model=Ridge,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,8,3,Ridge,Day nRMSE (%),29.73,29.73046282926183,results/Table2.csv,model=Ridge,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,8,4,Ridge,Peak MAE (kW),752.21,752.2079479670392,results/Table2.csv,model=Ridge,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,8,5,Ridge,Time MAE (min),169.89,169.8939479638009,results/Table2.csv,model=Ridge,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,8,6,Ridge,Ramp MAE (kW/15 min),166.09,166.09367423449407,results/Table2.csv,model=Ridge,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,9,2,Residual HistGB,Day RMSE (kW),854.11,854.1091229554298,results/Table2.csv,model=HGBresid,day_rmse_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,9,3,Residual HistGB,Day nRMSE (%),32.02,32.018334392861604,results/Table2.csv,model=HGBresid,nrmse_pct,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,9,4,Residual HistGB,Peak MAE (kW),877.32,877.32234447745,results/Table2.csv,model=HGBresid,peak_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,9,5,Residual HistGB,Time MAE (min),190.55,190.54769984917044,results/Table2.csv,model=HGBresid,peak_time_mae_min,direct,source/april/april_per_site.csv,recompute.april,site means
+T2,9,6,Residual HistGB,Ramp MAE (kW/15 min),161.25,161.2487304635539,results/Table2.csv,model=HGBresid,ramp_mae_kw,direct,source/april/april_per_site.csv,recompute.april,site means
+T3,1,2,PG-8,Day nRMSE (%),27.59 ± 0.99,27.587992058257488 | 0.9869243937646833,results/Table3_mean.csv,arm=PG8,nrmse_pct | sd_nrmse_pct,mean ± SD,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,1,3,PG-8,Peak MAE (kW),280.70,280.6991773869246,results/Table3_mean.csv,arm=PG8,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,1,4,PG-8,Time MAE (min),172.47,172.4674943438914,results/Table3_mean.csv,arm=PG8,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,1,5,PG-8,Tail MAE (kW),627.83,627.8330159387556,results/Table3_mean.csv,arm=PG8,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,1,6,PG-8,Duration MAE (min),81.05,81.04643836555601,results/Table3_mean.csv,arm=PG8,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,1,7,PG-8,Ramp MAE (kW/15 min),132.35,132.3538469609078,results/Table3_mean.csv,arm=PG8,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,2,PG-40,Day nRMSE (%),28.03 ± 0.63,28.025771336124613 | 0.6268013150160789,results/Table3_mean.csv,arm=PG40,nrmse_pct | sd_nrmse_pct,mean ± SD,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,3,PG-40,Peak MAE (kW),323.45,323.4525761663266,results/Table3_mean.csv,arm=PG40,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,4,PG-40,Time MAE (min),174.40,174.3966454134101,results/Table3_mean.csv,arm=PG40,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,5,PG-40,Tail MAE (kW),693.78,693.7796580410298,results/Table3_mean.csv,arm=PG40,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,6,PG-40,Duration MAE (min),76.02,76.01728061154532,results/Table3_mean.csv,arm=PG40,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,2,7,PG-40,Ramp MAE (kW/15 min),132.32,132.32280964934338,results/Table3_mean.csv,arm=PG40,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,2,Cross-Unet,Day nRMSE (%),26.03 ± 1.06,26.034140354561845 | 1.0583381291734613,results/Table3_mean.csv,arm=CrossUnet,nrmse_pct | sd_nrmse_pct,mean ± SD,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,3,Cross-Unet,Peak MAE (kW),575.24,575.2382240928204,results/Table3_mean.csv,arm=CrossUnet,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,4,Cross-Unet,Time MAE (min),197.71,197.70552944604418,results/Table3_mean.csv,arm=CrossUnet,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,5,Cross-Unet,Tail MAE (kW),748.30,748.2975704459462,results/Table3_mean.csv,arm=CrossUnet,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,6,Cross-Unet,Duration MAE (min),84.66,84.66215412038942,results/Table3_mean.csv,arm=CrossUnet,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,3,7,Cross-Unet,Ramp MAE (kW/15 min),127.46,127.46202142288317,results/Table3_mean.csv,arm=CrossUnet,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,2,GRU,Day nRMSE (%),25.71 ± 0.35,25.711942211565834 | 0.3508380338164366,results/Table3_mean.csv,arm=GRU,nrmse_pct | sd_nrmse_pct,mean ± SD,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,3,GRU,Peak MAE (kW),457.68,457.68424056651355,results/Table3_mean.csv,arm=GRU,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,4,GRU,Time MAE (min),168.79,168.7876345468257,results/Table3_mean.csv,arm=GRU,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,5,GRU,Tail MAE (kW),688.02,688.0174236542417,results/Table3_mean.csv,arm=GRU,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,6,GRU,Duration MAE (min),87.45,87.44613739201975,results/Table3_mean.csv,arm=GRU,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,4,7,GRU,Ramp MAE (kW/15 min),129.90,129.90334830664602,results/Table3_mean.csv,arm=GRU,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,2,Ridge,Day nRMSE (%),26.38,26.375651508762964,results/Table3_mean.csv,arm=Ridge,nrmse_pct,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,3,Ridge,Peak MAE (kW),556.07,556.0686717773817,results/Table3_mean.csv,arm=Ridge,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,4,Ridge,Time MAE (min),156.33,156.3270541958042,results/Table3_mean.csv,arm=Ridge,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,5,Ridge,Tail MAE (kW),778.01,778.0139352632048,results/Table3_mean.csv,arm=Ridge,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,6,Ridge,Duration MAE (min),95.49,95.48633449883451,results/Table3_mean.csv,arm=Ridge,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,5,7,Ridge,Ramp MAE (kW/15 min),129.23,129.22875935419034,results/Table3_mean.csv,arm=Ridge,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,2,Residual HistGB,Day nRMSE (%),27.45,27.454575998680987,results/Table3_mean.csv,arm=HistGB,nrmse_pct,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,3,Residual HistGB,Peak MAE (kW),717.45,717.4486722978914,results/Table3_mean.csv,arm=HistGB,peak_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,4,Residual HistGB,Time MAE (min),212.05,212.04971890854245,results/Table3_mean.csv,arm=HistGB,peak_time_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,5,Residual HistGB,Tail MAE (kW),890.96,890.9641050069698,results/Table3_mean.csv,arm=HistGB,tail_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,6,Residual HistGB,Duration MAE (min),95.52,95.51942273412861,results/Table3_mean.csv,arm=HistGB,duration_min,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T3,6,7,Residual HistGB,Ramp MAE (kW/15 min),124.14,124.14222429152304,results/Table3_mean.csv,arm=HistGB,ramp_kw,direct,source/rev5/csv/00_Table3.csv,recompute.compute,recalculated
+T4,1,2,PG-8,Parameters,"1,348",1348,results/Table4.csv,arm=PG8,parameters,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,1,3,PG-8,Median (ms),0.5890,0.589,results/Table4.csv,arm=PG8,p50_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,1,4,PG-8,95th percentile (ms),0.9389,0.9389449999999998,results/Table4.csv,arm=PG8,p95_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,2,2,PG-40,Parameters,"18,148",18148,results/Table4.csv,arm=PG40,parameters,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,2,3,PG-40,Median (ms),0.6828,0.6828000000000001,results/Table4.csv,arm=PG40,p50_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,2,4,PG-40,95th percentile (ms),1.0647,1.0646849999999999,results/Table4.csv,arm=PG40,p95_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,3,2,"Cross-Unet, timing only",Parameters,"5,877,998",5877998,results/Table4.csv,arm=CrossUnet_size,parameters,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,3,3,"Cross-Unet, timing only",Median (ms),6.9978,6.9978,results/Table4.csv,arm=CrossUnet_size,p50_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,3,4,"Cross-Unet, timing only",95th percentile (ms),10.4888,10.488774999999999,results/Table4.csv,arm=CrossUnet_size,p95_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,4,2,"Cross-Unet, local accuracy model",Parameters,"18,605,342",18605342,results/Table4.csv,arm=CrossUnet_local,parameters,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,4,3,"Cross-Unet, local accuracy model",Median (ms),20.5432,20.54315,results/Table4.csv,arm=CrossUnet_local,p50_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T4,4,4,"Cross-Unet, local accuracy model",95th percentile (ms),35.1821,35.18206499999999,results/Table4.csv,arm=CrossUnet_local,p95_ms,direct,source/rev5/csv/03_latency.csv,recompute.latency,recalculated
+T5,1,4,Fixed,Epochs,25,25,source/rev5/summaries/01_fit_log.csv,equal_PG8_composite,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,1,5,Fixed,Day nRMSE (%),27.59,27.587989543592794,results/Table5_mean.csv,arm=equal_PG8_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,1,6,Fixed,Peak MAE (kW),280.70,280.6991080519332,results/Table5_mean.csv,arm=equal_PG8_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,1,7,Fixed,Time MAE (min),172.47,172.4674943438914,results/Table5_mean.csv,arm=equal_PG8_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,1,8,Fixed,Ramp MAE (kW/15 min),132.35,132.3538523908319,results/Table5_mean.csv,arm=equal_PG8_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,2,4,Fixed,Epochs,25,25,source/rev5/summaries/01_fit_log.csv,equal_GRU_composite,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,2,5,Fixed,Day nRMSE (%),26.07,26.07164304900278,results/Table5_mean.csv,arm=equal_GRU_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,2,6,Fixed,Peak MAE (kW),269.39,269.385638383516,results/Table5_mean.csv,arm=equal_GRU_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,2,7,Fixed,Time MAE (min),204.31,204.31049842314548,results/Table5_mean.csv,arm=equal_GRU_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,2,8,Fixed,Ramp MAE (kW/15 min),128.13,128.12778761379778,results/Table5_mean.csv,arm=equal_GRU_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,3,4,Fixed,Epochs,25,25,source/rev5/summaries/01_fit_log.csv,equal_PG8_original,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,3,5,Fixed,Day nRMSE (%),26.54,26.53995637824956,results/Table5_mean.csv,arm=equal_PG8_original,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,3,6,Fixed,Peak MAE (kW),389.27,389.2744129421375,results/Table5_mean.csv,arm=equal_PG8_original,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,3,7,Fixed,Time MAE (min),188.40,188.39736133964075,results/Table5_mean.csv,arm=equal_PG8_original,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,3,8,Fixed,Ramp MAE (kW/15 min),125.72,125.72310927585616,results/Table5_mean.csv,arm=equal_PG8_original,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,4,4,Fixed,Epochs,25,25,source/rev5/summaries/01_fit_log.csv,equal_GRU_original,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,4,5,Fixed,Day nRMSE (%),24.98,24.98224784063633,results/Table5_mean.csv,arm=equal_GRU_original,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,4,6,Fixed,Peak MAE (kW),446.24,446.2433633791549,results/Table5_mean.csv,arm=equal_GRU_original,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,4,7,Fixed,Time MAE (min),198.44,198.44418346359527,results/Table5_mean.csv,arm=equal_GRU_original,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,4,8,Fixed,Ramp MAE (kW/15 min),125.98,125.97584937734325,results/Table5_mean.csv,arm=equal_GRU_original,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,5,4,Selected,Epochs,25,25,source/rev5/summaries/01_fit_log.csv,equal_PG8_composite,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,5,5,Selected,Day nRMSE (%),27.59,27.587989543592794,results/Table5_mean.csv,arm=feb_PG8_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,5,6,Selected,Peak MAE (kW),280.70,280.6991080519332,results/Table5_mean.csv,arm=feb_PG8_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,5,7,Selected,Time MAE (min),172.47,172.4674943438914,results/Table5_mean.csv,arm=feb_PG8_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,5,8,Selected,Ramp MAE (kW/15 min),132.35,132.3538523908319,results/Table5_mean.csv,arm=feb_PG8_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,6,4,Selected,Epochs,23,23,source/rev5/summaries/01_fit_log.csv,feb_GRU_composite,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,6,5,Selected,Day nRMSE (%),26.24,26.23799006674176,results/Table5_mean.csv,arm=feb_GRU_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,6,6,Selected,Peak MAE (kW),288.43,288.430239417785,results/Table5_mean.csv,arm=feb_GRU_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,6,7,Selected,Time MAE (min),216.86,216.8550880981764,results/Table5_mean.csv,arm=feb_GRU_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,6,8,Selected,Ramp MAE (kW/15 min),127.51,127.5070694465422,results/Table5_mean.csv,arm=feb_GRU_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,7,4,Selected,Epochs,6,6,source/rev5/summaries/01_fit_log.csv,feb_PG8_original,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,7,5,Selected,Day nRMSE (%),27.72,27.721143168609967,results/Table5_mean.csv,arm=feb_PG8_original,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,7,6,Selected,Peak MAE (kW),532.92,532.9220382934014,results/Table5_mean.csv,arm=feb_PG8_original,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,7,7,Selected,Time MAE (min),179.23,179.23290809680515,results/Table5_mean.csv,arm=feb_PG8_original,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,7,8,Selected,Ramp MAE (kW/15 min),124.50,124.49727117872976,results/Table5_mean.csv,arm=feb_PG8_original,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,8,4,Selected,Epochs,4,4,source/rev5/summaries/01_fit_log.csv,feb_GRU_original,epochs,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,8,5,Selected,Day nRMSE (%),25.48,25.482187868151158,results/Table5_mean.csv,arm=feb_GRU_original,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,8,6,Selected,Peak MAE (kW),379.04,379.0369420747402,results/Table5_mean.csv,arm=feb_GRU_original,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,8,7,Selected,Time MAE (min),166.16,166.16074900589607,results/Table5_mean.csv,arm=feb_GRU_original,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T5,8,8,Selected,Ramp MAE (kW/15 min),132.81,132.80520443427804,results/Table5_mean.csv,arm=feb_GRU_original,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+T6,1,2,Persistence,Day nRMSE (%),30.65,30.64709894208333,results/Table6_mean.csv,arm=lag24_fallback,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,1,3,Persistence,Peak MAE (kW),153.44,153.43690072451133,results/Table6_mean.csv,arm=lag24_fallback,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,1,4,Persistence,Time MAE (min),244.59,244.59259259259255,results/Table6_mean.csv,arm=lag24_fallback,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,1,5,Persistence,Ramp MAE (kW/15 min),169.41,169.41386850311903,results/Table6_mean.csv,arm=lag24_fallback,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,2,2,PG-8,Day nRMSE (%),26.37,26.372449644987665,results/Table6_mean.csv,arm=PG8,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,2,3,PG-8,Peak MAE (kW),229.46,229.4603846890791,results/Table6_mean.csv,arm=PG8,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,2,4,PG-8,Time MAE (min),197.70,197.69563492063492,results/Table6_mean.csv,arm=PG8,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,2,5,PG-8,Ramp MAE (kW/15 min),132.42,132.42451359119985,results/Table6_mean.csv,arm=PG8,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,3,2,"GRU, matched",Day nRMSE (%),25.23,25.22855029956724,results/Table6_mean.csv,arm=equal_GRU_composite,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,3,3,"GRU, matched",Peak MAE (kW),249.69,249.690114704592,results/Table6_mean.csv,arm=equal_GRU_composite,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,3,4,"GRU, matched",Time MAE (min),223.90,223.90238095238092,results/Table6_mean.csv,arm=equal_GRU_composite,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,3,5,"GRU, matched",Ramp MAE (kW/15 min),128.68,128.68280669272755,results/Table6_mean.csv,arm=equal_GRU_composite,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,4,2,PG-40,Day nRMSE (%),26.49,26.49055155113631,results/Table6_mean.csv,arm=PG40,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,4,3,PG-40,Peak MAE (kW),274.50,274.49873367898743,results/Table6_mean.csv,arm=PG40,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,4,4,PG-40,Time MAE (min),200.32,200.3212962962963,results/Table6_mean.csv,arm=PG40,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,4,5,PG-40,Ramp MAE (kW/15 min),132.19,132.19072431456655,results/Table6_mean.csv,arm=PG40,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,5,2,"GRU, archived",Day nRMSE (%),24.91,24.905620753650375,results/Table6_mean.csv,arm=GRU,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,5,3,"GRU, archived",Peak MAE (kW),416.01,416.0100996403038,results/Table6_mean.csv,arm=GRU,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,5,4,"GRU, archived",Time MAE (min),193.77,193.7679894179894,results/Table6_mean.csv,arm=GRU,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,5,5,"GRU, archived",Ramp MAE (kW/15 min),130.18,130.17903123982754,results/Table6_mean.csv,arm=GRU,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,6,2,Cross-Unet,Day nRMSE (%),24.75,24.74707414686842,results/Table6_mean.csv,arm=CrossUnet,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,6,3,Cross-Unet,Peak MAE (kW),506.71,506.71428889143226,results/Table6_mean.csv,arm=CrossUnet,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,6,4,Cross-Unet,Time MAE (min),207.34,207.34113756613755,results/Table6_mean.csv,arm=CrossUnet,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,6,5,Cross-Unet,Ramp MAE (kW/15 min),128.67,128.67034040064732,results/Table6_mean.csv,arm=CrossUnet,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,7,2,Ridge,Day nRMSE (%),25.67,25.67168545251307,results/Table6_mean.csv,arm=Ridge,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,7,3,Ridge,Peak MAE (kW),523.14,523.142203628977,results/Table6_mean.csv,arm=Ridge,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,7,4,Ridge,Time MAE (min),188.90,188.90211640211638,results/Table6_mean.csv,arm=Ridge,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,7,5,Ridge,Ramp MAE (kW/15 min),129.48,129.47960932302217,results/Table6_mean.csv,arm=Ridge,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,8,2,Residual HistGB,Day nRMSE (%),27.71,27.707903989047654,results/Table6_mean.csv,arm=HistGB,nrmse_pct,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,8,3,Residual HistGB,Peak MAE (kW),708.67,708.6733588635557,results/Table6_mean.csv,arm=HistGB,peak_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,8,4,Residual HistGB,Time MAE (min),218.91,218.9074074074074,results/Table6_mean.csv,arm=HistGB,peak_time_min,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T6,8,5,Residual HistGB,Ramp MAE (kW/15 min),124.93,124.9310441565647,results/Table6_mean.csv,arm=HistGB,ramp_kw,direct,source/rev5/csv/02_persistence.csv,recompute.compute,recalculated
+T7,1,2,"PG-8, learned weights",Day nRMSE (%),25.330,25.330379619487545,results/Table7.csv,arm=PG8,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,1,3,"PG-8, learned weights",Peak MAE (kW),428.46,428.45852110252713,results/Table7.csv,arm=PG8,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,1,4,"PG-8, learned weights",Day ramp MAE (kW/15 min),268.49,268.4854214705689,results/Table7.csv,arm=PG8,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,1,5,"PG-8, learned weights",Normalized day ramp MAE (%),10.416,10.41635382366123,results/Table7.csv,arm=PG8,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,2,2,Omit irradiance curve,Day nRMSE (%),26.470,26.470246137541842,results/Table7.csv,arm=no_irradiance,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,2,3,Omit irradiance curve,Peak MAE (kW),465.23,465.2345493246724,results/Table7.csv,arm=no_irradiance,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,2,4,Omit irradiance curve,Day ramp MAE (kW/15 min),278.56,278.55568642724506,results/Table7.csv,arm=no_irradiance,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,2,5,Omit irradiance curve,Normalized day ramp MAE (%),10.798,10.797593666097011,results/Table7.csv,arm=no_irradiance,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,3,2,Omit geometry curve,Day nRMSE (%),25.383,25.382866614308792,results/Table7.csv,arm=no_geometry,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,3,3,Omit geometry curve,Peak MAE (kW),412.47,412.46741814755603,results/Table7.csv,arm=no_geometry,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,3,4,Omit geometry curve,Day ramp MAE (kW/15 min),272.84,272.8405114642918,results/Table7.csv,arm=no_geometry,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,3,5,Omit geometry curve,Normalized day ramp MAE (%),10.579,10.579456602502146,results/Table7.csv,arm=no_geometry,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,4,2,Omit previous-day curve,Day nRMSE (%),24.975,24.97482453176847,results/Table7.csv,arm=no_lag,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,4,3,Omit previous-day curve,Peak MAE (kW),451.30,451.3034451569465,results/Table7.csv,arm=no_lag,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,4,4,Omit previous-day curve,Day ramp MAE (kW/15 min),258.97,258.970521481035,results/Table7.csv,arm=no_lag,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,4,5,Omit previous-day curve,Normalized day ramp MAE (%),10.041,10.040588638992823,results/Table7.csv,arm=no_lag,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,5,2,"Omit curve, retain lag features",Day nRMSE (%),24.969,24.969391029002253,results/Table7.csv,arm=no_lag_packet_retained,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,5,3,"Omit curve, retain lag features",Peak MAE (kW),449.42,449.41876202646677,results/Table7.csv,arm=no_lag_packet_retained,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,5,4,"Omit curve, retain lag features",Day ramp MAE (kW/15 min),261.64,261.64477885132027,results/Table7.csv,arm=no_lag_packet_retained,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,5,5,"Omit curve, retain lag features",Normalized day ramp MAE (%),10.153,10.152755448047715,results/Table7.csv,arm=no_lag_packet_retained,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,6,2,Uniform weights,Day nRMSE (%),25.350,25.349662861456228,results/Table7.csv,arm=uniform,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,6,3,Uniform weights,Peak MAE (kW),407.96,407.9632420459395,results/Table7.csv,arm=uniform,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,6,4,Uniform weights,Day ramp MAE (kW/15 min),277.50,277.50220425728594,results/Table7.csv,arm=uniform,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,6,5,Uniform weights,Normalized day ramp MAE (%),10.764,10.764478391308387,results/Table7.csv,arm=uniform,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,7,2,"GRU, composite loss",Day nRMSE (%),25.529,25.5286544763733,results/Table7.csv,arm=GRU,nrmse_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,7,3,"GRU, composite loss",Peak MAE (kW),403.38,403.3774808027563,results/Table7.csv,arm=GRU,peak_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,7,4,"GRU, composite loss",Day ramp MAE (kW/15 min),287.69,287.6882095188759,results/Table7.csv,arm=GRU,day_ramp_kw,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T7,7,5,"GRU, composite loss",Normalized day ramp MAE (%),11.181,11.181202364982443,results/Table7.csv,arm=GRU,day_nramp_pct,direct,source/rev5/csv/04_drop_curve.csv | source/rev5/csv/05_uniform.csv | source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+T8,1,2,PG-8,nRMSE (%) Original,43.92,43.916885283649336,results/Table8.csv,arm=PG8,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,1,3,PG-8,nRMSE (%) Corrected,43.82,43.81851431229057,results/Table8.csv,arm=PG8,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,1,4,PG-8,Peak (%) Original,63.34,63.34385407716062,results/Table8.csv,arm=PG8,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,1,5,PG-8,Peak (%) Corrected,63.35,63.352150848063914,results/Table8.csv,arm=PG8,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,1,6,PG-8,Peak (kW) Original,62916.32,62916.31868733924,results/Table8.csv,arm=PG8,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,1,7,PG-8,Peak (kW) Corrected,62942.30,62942.303880753716,results/Table8.csv,arm=PG8,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,2,"GRU, matched",nRMSE (%) Original,35.99,35.98679733802451,results/Table8.csv,arm=GRU,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,3,"GRU, matched",nRMSE (%) Corrected,35.84,35.83732276752629,results/Table8.csv,arm=GRU,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,4,"GRU, matched",Peak (%) Original,44.83,44.826151924249416,results/Table8.csv,arm=GRU,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,5,"GRU, matched",Peak (%) Corrected,44.76,44.7619124228179,results/Table8.csv,arm=GRU,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,6,"GRU, matched",Peak (kW) Original,44892.22,44892.21923101974,results/Table8.csv,arm=GRU,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,2,7,"GRU, matched",Peak (kW) Corrected,44868.32,44868.32412085794,results/Table8.csv,arm=GRU,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,2,Persistence,nRMSE (%) Original,30.72,30.72135580366144,results/Table8.csv,arm=lag24_fallback,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,3,Persistence,nRMSE (%) Corrected,30.63,30.625015931879794,results/Table8.csv,arm=lag24_fallback,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,4,Persistence,Peak (%) Original,10.36,10.358864439796717,results/Table8.csv,arm=lag24_fallback,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,5,Persistence,Peak (%) Corrected,10.67,10.672443901378717,results/Table8.csv,arm=lag24_fallback,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,6,Persistence,Peak (kW) Original,10560.91,10560.909303111244,results/Table8.csv,arm=lag24_fallback,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,3,7,Persistence,Peak (kW) Corrected,10779.87,10779.871609614029,results/Table8.csv,arm=lag24_fallback,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,2,PG-40,nRMSE (%) Original,44.34,44.339273604943116,results/Table8.csv,arm=PG40,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,3,PG-40,nRMSE (%) Corrected,44.25,44.25008809432286,results/Table8.csv,arm=PG40,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,4,PG-40,Peak (%) Original,65.31,65.30893856375509,results/Table8.csv,arm=PG40,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,5,PG-40,Peak (%) Corrected,65.32,65.32263398693108,results/Table8.csv,arm=PG40,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,6,PG-40,Peak (kW) Original,64862.82,64862.8188617259,results/Table8.csv,arm=PG40,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,4,7,PG-40,Peak (kW) Corrected,64893.95,64893.94901220478,results/Table8.csv,arm=PG40,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,2,"GRU, archived",nRMSE (%) Original,28.99,28.986053998338384,results/Table8.csv,arm=GRU_archive,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,3,"GRU, archived",nRMSE (%) Corrected,28.92,28.924597310237083,results/Table8.csv,arm=GRU_archive,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,4,"GRU, archived",Peak (%) Original,28.80,28.7986511921232,results/Table8.csv,arm=GRU_archive,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,5,"GRU, archived",Peak (%) Corrected,28.55,28.552227811470903,results/Table8.csv,arm=GRU_archive,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,6,"GRU, archived",Peak (kW) Original,29321.41,29321.405023950952,results/Table8.csv,arm=GRU_archive,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,5,7,"GRU, archived",Peak (kW) Corrected,29134.65,29134.653581322335,results/Table8.csv,arm=GRU_archive,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,2,Ridge,nRMSE (%) Original,69.33,69.32659931680062,results/Table8.csv,arm=Ridge,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,3,Ridge,nRMSE (%) Corrected,69.48,69.48248232706099,results/Table8.csv,arm=Ridge,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,4,Ridge,Peak (%) Original,27.80,27.80247266792775,results/Table8.csv,arm=Ridge,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,5,Ridge,Peak (%) Corrected,27.89,27.885830275138584,results/Table8.csv,arm=Ridge,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,6,Ridge,Peak (kW) Original,29504.32,29504.31846294689,results/Table8.csv,arm=Ridge,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,6,7,Ridge,Peak (kW) Corrected,29568.98,29568.98141077996,results/Table8.csv,arm=Ridge,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,2,Residual HistGB,nRMSE (%) Original,33.89,33.887559684377834,results/Table8.csv,arm=HistGB,original_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,3,Residual HistGB,nRMSE (%) Corrected,34.45,34.44520026776481,results/Table8.csv,arm=HistGB,corrected_nrmse_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,4,Residual HistGB,Peak (%) Original,41.45,41.4540821626927,results/Table8.csv,arm=HistGB,original_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,5,Residual HistGB,Peak (%) Corrected,42.60,42.60003442100902,results/Table8.csv,arm=HistGB,corrected_peak_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,6,Residual HistGB,Peak (kW) Original,41414.32,41414.32307221304,results/Table8.csv,arm=HistGB,original_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+T8,7,7,Residual HistGB,Peak (kW) Corrected,42755.88,42755.87886656335,results/Table8.csv,arm=HistGB,corrected_peak_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,2,PG-8,Time O (min),201.96,201.95833333333334,results/Table8.csv,arm=PG8,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,3,PG-8,Time C (min),200.73,200.7326388888889,results/Table8.csv,arm=PG8,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,4,PG-8,Ramp O (kW),4042.97,4042.9701204046564,results/Table8.csv,arm=PG8,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,5,PG-8,Ramp C (kW),4057.65,4057.6461404888532,results/Table8.csv,arm=PG8,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,6,PG-8,Day O (%),8.30,8.29626820621299,results/Table8.csv,arm=PG8,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,1,7,PG-8,Day C (%),8.31,8.31181261253831,results/Table8.csv,arm=PG8,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,2,"GRU, matched",Time O (min),191.66,191.66319444444446,results/Table8.csv,arm=GRU,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,3,"GRU, matched",Time C (min),193.64,193.6388888888889,results/Table8.csv,arm=GRU,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,4,"GRU, matched",Ramp O (kW),4118.35,4118.353027155572,results/Table8.csv,arm=GRU,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,5,"GRU, matched",Ramp C (kW),4139.76,4139.75630244048,results/Table8.csv,arm=GRU,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,6,"GRU, matched",Day O (%),8.39,8.389578987114373,results/Table8.csv,arm=GRU,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,2,7,"GRU, matched",Day C (%),8.42,8.419154664294751,results/Table8.csv,arm=GRU,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,2,Persistence,Time O (min),160.87,160.86805555555554,results/Table8.csv,arm=lag24_fallback,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,3,Persistence,Time C (min),167.69,167.69097222222217,results/Table8.csv,arm=lag24_fallback,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,4,Persistence,Ramp O (kW),5577.60,5577.600543519419,results/Table8.csv,arm=lag24_fallback,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,5,Persistence,Ramp C (kW),5639.60,5639.596955624685,results/Table8.csv,arm=lag24_fallback,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,6,Persistence,Day O (%),11.57,11.570074893441344,results/Table8.csv,arm=lag24_fallback,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,3,7,Persistence,Day C (%),11.69,11.685136908878343,results/Table8.csv,arm=lag24_fallback,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,2,PG-40,Time O (min),213.51,213.50694444444449,results/Table8.csv,arm=PG40,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,3,PG-40,Time C (min),213.25,213.24652777777777,results/Table8.csv,arm=PG40,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,4,PG-40,Ramp O (kW),4009.74,4009.7413191469777,results/Table8.csv,arm=PG40,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,5,PG-40,Ramp C (kW),4023.32,4023.322411496342,results/Table8.csv,arm=PG40,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,6,PG-40,Day O (%),8.23,8.23063950623121,results/Table8.csv,arm=PG40,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,4,7,PG-40,Day C (%),8.24,8.243469688202948,results/Table8.csv,arm=PG40,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,2,"GRU, archived",Time O (min),166.15,166.14583333333337,results/Table8.csv,arm=GRU_archive,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,3,"GRU, archived",Time C (min),161.44,161.4409722222222,results/Table8.csv,arm=GRU_archive,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,4,"GRU, archived",Ramp O (kW),4226.39,4226.388215091853,results/Table8.csv,arm=GRU_archive,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,5,"GRU, archived",Ramp C (kW),4251.22,4251.223198809796,results/Table8.csv,arm=GRU_archive,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,6,"GRU, archived",Day O (%),8.64,8.637677745624684,results/Table8.csv,arm=GRU_archive,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,5,7,"GRU, archived",Day C (%),8.67,8.67247235485769,results/Table8.csv,arm=GRU_archive,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,2,Ridge,Time O (min),334.70,334.70486111111103,results/Table8.csv,arm=Ridge,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,3,Ridge,Time C (min),331.20,331.1979166666667,results/Table8.csv,arm=Ridge,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,4,Ridge,Ramp O (kW),5988.09,5988.089898597627,results/Table8.csv,arm=Ridge,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,5,Ridge,Ramp C (kW),6005.74,6005.7395602484075,results/Table8.csv,arm=Ridge,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,6,Ridge,Day O (%),8.23,8.229272563978409,results/Table8.csv,arm=Ridge,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,6,7,Ridge,Day C (%),8.24,8.241770694347483,results/Table8.csv,arm=Ridge,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,2,Residual HistGB,Time O (min),207.03,207.03124999999997,results/Table8.csv,arm=HistGB,original_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,3,Residual HistGB,Time C (min),210.62,210.625,results/Table8.csv,arm=HistGB,corrected_peak_time_min,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,4,Residual HistGB,Ramp O (kW),4235.76,4235.764347523903,results/Table8.csv,arm=HistGB,original_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,5,Residual HistGB,Ramp C (kW),4251.06,4251.063503532098,results/Table8.csv,arm=HistGB,corrected_ramp_kw,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,6,Residual HistGB,Day O (%),8.61,8.607745320386446,results/Table8.csv,arm=HistGB,original_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S6,7,7,Residual HistGB,Day C (%),8.66,8.663776501901816,results/Table8.csv,arm=HistGB,corrected_day_nramp_pct,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.compute,recalculated
+S9,1,2,Archived GRU,Day nRMSE (%),25.71,25.711942211565834,results/Table5_mean.csv,arm=GRU,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,1,3,Archived GRU,Peak MAE (kW),457.68,457.68424056651355,results/Table5_mean.csv,arm=GRU,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,1,4,Archived GRU,Time MAE (min),168.79,168.7876345468257,results/Table5_mean.csv,arm=GRU,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,1,5,Archived GRU,Ramp MAE (kW/15 min),129.90,129.90334830664602,results/Table5_mean.csv,arm=GRU,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,2,2,"Original, 6 epochs",Day nRMSE (%),25.71,25.711891917951725,results/Table5_mean.csv,arm=native6_GRU_original,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,2,3,"Original, 6 epochs",Peak MAE (kW),457.63,457.6304324338195,results/Table5_mean.csv,arm=native6_GRU_original,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,2,4,"Original, 6 epochs",Time MAE (min),168.79,168.7876345468257,results/Table5_mean.csv,arm=native6_GRU_original,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,2,5,"Original, 6 epochs",Ramp MAE (kW/15 min),129.90,129.9019839343942,results/Table5_mean.csv,arm=native6_GRU_original,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,3,2,"Composite, 6 epochs",Day nRMSE (%),26.58,26.578804337616607,results/Table5_mean.csv,arm=native6_GRU_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,3,3,"Composite, 6 epochs",Peak MAE (kW),344.13,344.1319516608384,results/Table5_mean.csv,arm=native6_GRU_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,3,4,"Composite, 6 epochs",Time MAE (min),165.02,165.02007147264504,results/Table5_mean.csv,arm=native6_GRU_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,3,5,"Composite, 6 epochs",Ramp MAE (kW/15 min),135.26,135.26465873622524,results/Table5_mean.csv,arm=native6_GRU_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,4,2,"Composite, 24 epochs",Day nRMSE (%),26.49,26.485645769818735,results/Table5_mean.csv,arm=nativeFeb_GRU_composite,nrmse_pct,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,4,3,"Composite, 24 epochs",Peak MAE (kW),285.69,285.6889122063209,results/Table5_mean.csv,arm=nativeFeb_GRU_composite,peak_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,4,4,"Composite, 24 epochs",Time MAE (min),226.49,226.49027320718497,results/Table5_mean.csv,arm=nativeFeb_GRU_composite,peak_time_min,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S9,4,5,"Composite, 24 epochs",Ramp MAE (kW/15 min),128.41,128.40768953211906,results/Table5_mean.csv,arm=nativeFeb_GRU_composite,ramp_kw,direct,source/rev5/csv/01_loss.csv,recompute.compute,recalculated
+S3,1,3,2024-12,PG-8 ramp (%),10.392,10.392194005602821,results/nine_pairs.csv,2024-12 / 42,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,1,4,2024-12,GRU ramp (%),11.430,11.430361454188256,results/nine_pairs.csv,2024-12 / 42,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,1,5,2024-12,Difference (pp),−1.038,-1.038167448585435,results/nine_pairs.csv,2024-12 / 42,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,1,6,2024-12,PG-8 peak (kW),536.64,536.6368019197964,results/nine_pairs.csv,2024-12 / 42,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,1,7,2024-12,GRU peak (kW),517.29,517.2919138055295,results/nine_pairs.csv,2024-12 / 42,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,2,3,2024-12,PG-8 ramp (%),10.474,10.473587583623168,results/nine_pairs.csv,2024-12 / 43,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,2,4,2024-12,GRU ramp (%),11.369,11.368670733689946,results/nine_pairs.csv,2024-12 / 43,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,2,5,2024-12,Difference (pp),−0.895,-0.8950831500667782,results/nine_pairs.csv,2024-12 / 43,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,2,6,2024-12,PG-8 peak (kW),554.25,554.2519997670831,results/nine_pairs.csv,2024-12 / 43,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,2,7,2024-12,GRU peak (kW),408.41,408.40809372874605,results/nine_pairs.csv,2024-12 / 43,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,3,3,2024-12,PG-8 ramp (%),10.277,10.276537001942597,results/nine_pairs.csv,2024-12 / 44,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,3,4,2024-12,GRU ramp (%),11.204,11.203589416974406,results/nine_pairs.csv,2024-12 / 44,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,3,5,2024-12,Difference (pp),−0.927,-0.9270524150318096,results/nine_pairs.csv,2024-12 / 44,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,3,6,2024-12,PG-8 peak (kW),578.17,578.1747136378868,results/nine_pairs.csv,2024-12 / 44,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,3,7,2024-12,GRU peak (kW),408.69,408.6908347190668,results/nine_pairs.csv,2024-12 / 44,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,4,3,2025-01,PG-8 ramp (%),10.235,10.235404606997678,results/nine_pairs.csv,2025-01 / 42,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,4,4,2025-01,GRU ramp (%),11.129,11.129486049246726,results/nine_pairs.csv,2025-01 / 42,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,4,5,2025-01,Difference (pp),−0.894,-0.894081442249048,results/nine_pairs.csv,2025-01 / 42,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,4,6,2025-01,PG-8 peak (kW),403.85,403.852434981852,results/nine_pairs.csv,2025-01 / 42,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,4,7,2025-01,GRU peak (kW),389.38,389.3763343553697,results/nine_pairs.csv,2025-01 / 42,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,5,3,2025-01,PG-8 ramp (%),10.612,10.611519106169748,results/nine_pairs.csv,2025-01 / 43,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,5,4,2025-01,GRU ramp (%),11.067,11.066715532582169,results/nine_pairs.csv,2025-01 / 43,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,5,5,2025-01,Difference (pp),−0.455,-0.45519642641242086,results/nine_pairs.csv,2025-01 / 43,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,5,6,2025-01,PG-8 peak (kW),327.65,327.6485958830562,results/nine_pairs.csv,2025-01 / 43,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,5,7,2025-01,GRU peak (kW),388.50,388.50495427888416,results/nine_pairs.csv,2025-01 / 43,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,6,3,2025-01,PG-8 ramp (%),10.452,10.452323654102923,results/nine_pairs.csv,2025-01 / 44,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,6,4,2025-01,GRU ramp (%),11.008,11.008327056860816,results/nine_pairs.csv,2025-01 / 44,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,6,5,2025-01,Difference (pp),−0.556,-0.5560034027578933,results/nine_pairs.csv,2025-01 / 44,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,6,6,2025-01,PG-8 peak (kW),365.93,365.93360435102954,results/nine_pairs.csv,2025-01 / 44,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,6,7,2025-01,GRU peak (kW),334.32,334.32336212398343,results/nine_pairs.csv,2025-01 / 44,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,7,3,2025-02,PG-8 ramp (%),10.558,10.557671293562906,results/nine_pairs.csv,2025-02 / 42,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,7,4,2025-02,GRU ramp (%),11.255,11.254851021733957,results/nine_pairs.csv,2025-02 / 42,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,7,5,2025-02,Difference (pp),−0.697,-0.6971797281710508,results/nine_pairs.csv,2025-02 / 42,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,7,6,2025-02,PG-8 peak (kW),405.76,405.75827519848775,results/nine_pairs.csv,2025-02 / 42,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,7,7,2025-02,GRU peak (kW),385.96,385.9561623714264,results/nine_pairs.csv,2025-02 / 42,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,8,3,2025-02,PG-8 ramp (%),10.335,10.33502590834222,results/nine_pairs.csv,2025-02 / 43,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,8,4,2025-02,GRU ramp (%),11.166,11.165986143727633,results/nine_pairs.csv,2025-02 / 43,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,8,5,2025-02,Difference (pp),−0.831,-0.8309602353854135,results/nine_pairs.csv,2025-02 / 43,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,8,6,2025-02,PG-8 peak (kW),336.14,336.1375334063296,results/nine_pairs.csv,2025-02 / 43,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,8,7,2025-02,GRU peak (kW),345.37,345.36985001924387,results/nine_pairs.csv,2025-02 / 43,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,9,3,2025-02,PG-8 ramp (%),10.413,10.412921252607006,results/nine_pairs.csv,2025-02 / 44,PG8_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,9,4,2025-02,GRU ramp (%),11.003,11.002833875838082,results/nine_pairs.csv,2025-02 / 44,GRU_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,9,5,2025-02,Difference (pp),−0.590,-0.5899126232310756,results/nine_pairs.csv,2025-02 / 44,delta_day_nramp_pct,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,9,6,2025-02,PG-8 peak (kW),347.73,347.73273077722223,results/nine_pairs.csv,2025-02 / 44,PG8_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S3,9,7,2025-02,GRU peak (kW),452.48,452.4758218225571,results/nine_pairs.csv,2025-02 / 44,GRU_peak_kw,direct,source/rev5/csv/09_rolling_gru.csv,recompute.compute,recalculated
+S5,1,3,Original,First (min),"−1,550",-1550,audit/clock_checks.csv,0 min / history,first_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,1,4,Original,Last (min),−125,-125,audit/clock_checks.csv,0 min / history,last_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,1,5,Original,Valid records,"82,944",82944,audit/clock_checks.csv,0 min / history,valid,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,1,6,Original,Median (s),284,284.0,audit/clock_checks.csv,0 min / history,label_minus_lastchanged_median_s,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,2,3,Original,First (min),−5,-5,audit/clock_checks.csv,0 min / target,first_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,2,4,Original,Last (min),"1,420",1420,audit/clock_checks.csv,0 min / target,last_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,2,5,Original,Valid records,"82,944",82944,audit/clock_checks.csv,0 min / target,valid,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,2,6,Original,Median (s),283,283.0,audit/clock_checks.csv,0 min / target,label_minus_lastchanged_median_s,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,3,3,Corrected,First (min),"−1,545",-1545,audit/clock_checks.csv,5 min / history,first_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,3,4,Corrected,Last (min),−120,-120,audit/clock_checks.csv,5 min / history,last_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,3,5,Corrected,Valid records,"82,944",82944,audit/clock_checks.csv,5 min / history,valid,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,3,6,Corrected,Median (s),283,283.0,audit/clock_checks.csv,5 min / history,label_minus_lastchanged_median_s,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,4,3,Corrected,First (min),0,0,audit/clock_checks.csv,5 min / target,first_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,4,4,Corrected,Last (min),"1,425",1425,audit/clock_checks.csv,5 min / target,last_physical_utc_min_relative,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,4,5,Corrected,Valid records,"82,944",82944,audit/clock_checks.csv,5 min / target,valid,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S5,4,6,Corrected,Median (s),283,283.0,audit/clock_checks.csv,5 min / target,label_minus_lastchanged_median_s,direct,audit/clock_checks.csv,audit_au.py,audit receipt
+S2,1,3,Fixed,Difference,1.52,1.516346494590021,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / nrmse_pct,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,1,4,Fixed,95% range,"[0.49, 2.99]",0.4907869686059456 | 2.989485868329974,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / nrmse_pct,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,1,5,Fixed,Raw p,0.25,0.25,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / nrmse_pct,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,2,3,Fixed,Difference,11.31,11.313469668417213,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_kw,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,2,4,Fixed,95% range,"[−25.92, 82.74]",-25.91757818128385 | 82.73989094983362,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_kw,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,2,5,Fixed,Raw p,1.00,1.0,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_kw,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,3,3,Fixed,Difference,−31.84,-31.843004079254086,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_time_min,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,3,4,Fixed,95% range,"[−43.64, −24.15]",-43.64029761904763 | -24.152579836829812,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_time_min,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,3,5,Fixed,Raw p,0.25,0.25,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / peak_time_min,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,4,3,Fixed,Difference,4.23,4.2260647770340825,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / ramp_kw,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,4,4,Fixed,95% range,"[1.80, 5.57]",1.8045318830030084 | 5.573099533142084,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / ramp_kw,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,4,5,Fixed,Raw p,0.25,0.25,results/paired.csv,strict114 / equal_PG8_composite / equal_GRU_composite / ramp_kw,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,5,3,Selected,Difference,1.35,1.3499994768510426,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / nrmse_pct,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,5,4,Selected,95% range,"[0.33, 2.73]",0.3296885090404187 | 2.729274739863037,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / nrmse_pct,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,5,5,Selected,Raw p,0.25,0.25,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / nrmse_pct,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,6,3,Selected,Difference,−7.73,-7.7311313658519225,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_kw,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,6,4,Selected,95% range,"[−47.56, 64.16]",-47.56056611187574 | 64.1607802772786,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_kw,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,6,5,Selected,Raw p,1.00,1.0,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_kw,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,7,3,Selected,Difference,−44.39,-44.38759375428495,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_time_min,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,7,4,Selected,95% range,"[−56.82, −40.16]",-56.81586538461539 | -40.16396573898236,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_time_min,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,7,5,Selected,Raw p,0.25,0.25,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / peak_time_min,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,8,3,Selected,Difference,4.85,4.846782944289686,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / ramp_kw,delta,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,8,4,Selected,95% range,"[2.60, 6.04]",2.6032950282456255 | 6.039916199913591,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / ramp_kw,lower | upper,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S2,8,5,Selected,Raw p,0.25,0.25,results/paired.csv,strict114 / feb_PG8_composite / feb_GRU_composite / ramp_kw,p_exact_week_swap,direct,source/rev5/csv/01_loss.csv,recompute.paired,recalculated
+S4,1,2,Day nRMSE (%),PG-8,26.37,26.372449644987665,results/paired.csv,clean89 / PG8 / lag24_fallback / nrmse_pct,mean_model,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,1,3,Day nRMSE (%),Persistence,30.65,30.64709894208333,results/paired.csv,clean89 / PG8 / lag24_fallback / nrmse_pct,mean_ref,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,1,4,Day nRMSE (%),Difference,−4.27,-4.274649297095664,results/paired.csv,clean89 / PG8 / lag24_fallback / nrmse_pct,delta,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,1,5,Day nRMSE (%),95% range,"[−6.52, −1.27]",-6.517638818947789 | -1.2666318614203733,results/paired.csv,clean89 / PG8 / lag24_fallback / nrmse_pct,lower | upper,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,1,6,Day nRMSE (%),Raw p,0.50,0.5,results/paired.csv,clean89 / PG8 / lag24_fallback / nrmse_pct,p_exact_week_swap,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,2,2,Peak height (kW),PG-8,229.46,229.4603846890791,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_kw,mean_model,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,2,3,Peak height (kW),Persistence,153.44,153.4369007245113,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_kw,mean_ref,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,2,4,Peak height (kW),Difference,76.02,76.02348396456779,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_kw,delta,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,2,5,Peak height (kW),95% range,"[30.69, 122.08]",30.692984838399415 | 122.0768168694429,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_kw,lower | upper,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,2,6,Peak height (kW),Raw p,0.25,0.25,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_kw,p_exact_week_swap,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,3,2,Peak time (min),PG-8,197.70,197.69563492063492,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_time_min,mean_model,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,3,3,Peak time (min),Persistence,244.59,244.59259259259255,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_time_min,mean_ref,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,3,4,Peak time (min),Difference,−46.90,-46.89695767195764,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_time_min,delta,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,3,5,Peak time (min),95% range,"[−94.27, −4.18]",-94.26991772116773 | -4.1791245791245615,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_time_min,lower | upper,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,3,6,Peak time (min),Raw p,0.25,0.25,results/paired.csv,clean89 / PG8 / lag24_fallback / peak_time_min,p_exact_week_swap,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,4,2,Ramp (kW/15 min),PG-8,132.42,132.42451359119985,results/paired.csv,clean89 / PG8 / lag24_fallback / ramp_kw,mean_model,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,4,3,Ramp (kW/15 min),Persistence,169.41,169.41386850311906,results/paired.csv,clean89 / PG8 / lag24_fallback / ramp_kw,mean_ref,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,4,4,Ramp (kW/15 min),Difference,−36.99,-36.98935491191921,results/paired.csv,clean89 / PG8 / lag24_fallback / ramp_kw,delta,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,4,5,Ramp (kW/15 min),95% range,"[−42.04, −33.37]",-42.03783479360271 | -33.3683221898665,results/paired.csv,clean89 / PG8 / lag24_fallback / ramp_kw,lower | upper,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S4,4,6,Ramp (kW/15 min),Raw p,0.25,0.25,results/paired.csv,clean89 / PG8 / lag24_fallback / ramp_kw,p_exact_week_swap,direct,source/rev5/csv/02_persistence.csv,recompute.paired,recalculated
+S7,1,3,Original,Difference,18.52,18.517702152911205,results/paired.csv,AU_strict / PG8 / GRU / peak_pct,delta,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,1,4,Original,95% range,"[16.69, 20.42]",16.689662078810002 | 20.42278341420453,results/paired.csv,AU_strict / PG8 / GRU / peak_pct,lower | upper,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,1,5,Original,Raw p,0.03125,0.03125,results/paired.csv,AU_strict / PG8 / GRU / peak_pct,p_exact_week_swap,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,1,6,Original,Holm p,0.0625,0.0625,results/paired.csv,AU_strict / PG8 / GRU / peak_pct,p_holm_primary,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,2,3,Original,Difference,52.98,52.98498963736391,results/paired.csv,AU_strict / PG8 / lag24_fallback / peak_pct,delta,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,2,4,Original,95% range,"[49.81, 56.31]",49.81021539299216 | 56.309534909346375,results/paired.csv,AU_strict / PG8 / lag24_fallback / peak_pct,lower | upper,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,2,5,Original,Raw p,0.03125,0.03125,results/paired.csv,AU_strict / PG8 / lag24_fallback / peak_pct,p_exact_week_swap,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,2,6,Original,Holm p,0.0625,0.0625,results/paired.csv,AU_strict / PG8 / lag24_fallback / peak_pct,p_holm_primary,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,3,3,Corrected,Difference,18.59,18.590238425246014,results/paired.csv,AU_corrected / PG8 / GRU / peak_pct,delta,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,3,4,Corrected,95% range,"[16.83, 20.46]",16.827469147449165 | 20.46312279743441,results/paired.csv,AU_corrected / PG8 / GRU / peak_pct,lower | upper,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,3,5,Corrected,Raw p,0.03125,0.03125,results/paired.csv,AU_corrected / PG8 / GRU / peak_pct,p_exact_week_swap,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,3,6,Corrected,Holm p,0.0625,0.0625,results/paired.csv,AU_corrected / PG8 / GRU / peak_pct,p_holm_primary,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,4,3,Corrected,Difference,52.68,52.6797069466852,results/paired.csv,AU_corrected / PG8 / lag24_fallback / peak_pct,delta,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,4,4,Corrected,95% range,"[49.21, 56.58]",49.20524852244066 | 56.58188114969239,results/paired.csv,AU_corrected / PG8 / lag24_fallback / peak_pct,lower | upper,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,4,5,Corrected,Raw p,0.03125,0.03125,results/paired.csv,AU_corrected / PG8 / lag24_fallback / peak_pct,p_exact_week_swap,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S7,4,6,Corrected,Holm p,0.0625,0.0625,results/paired.csv,AU_corrected / PG8 / lag24_fallback / peak_pct,p_holm_primary,direct,source/rev5/csv/06_external.csv | source/clock/06_corrected.csv,recompute.paired,recalculated
+S8,1,2,Day nRMSE (%),PG-40,27.653,0.27653439012598025,results/April51_blocks.csv,day_nrmse,PG40,×100,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,1,3,Day nRMSE (%),Direct CNN,27.564,0.27563598497374986,results/April51_blocks.csv,day_nrmse,CNN,×100,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,1,4,Day nRMSE (%),Difference,0.090,0.0008984051522303305,results/April51_blocks.csv,day_nrmse,delta,×100,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,1,5,Day nRMSE (%),95% range,"[−0.21, 0.34]",-0.002056559173527045 | 0.0034019295527334624,results/April51_blocks.csv,day_nrmse,lower | upper,×100,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,2,2,Peak height (kW),PG-40,192.86,192.85932798191433,results/April51_blocks.csv,peak_mae_kw,PG40,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,2,3,Peak height (kW),Direct CNN,316.88,316.88097866337284,results/April51_blocks.csv,peak_mae_kw,CNN,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,2,4,Peak height (kW),Difference,−124.02,-124.02165068145851,results/April51_blocks.csv,peak_mae_kw,delta,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,2,5,Peak height (kW),95% range,"[−191.02, −10.80]",-191.01530510838296 | -10.804234455112635,results/April51_blocks.csv,peak_mae_kw,lower | upper,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,3,2,Peak time (min),PG-40,171.01,171.00867269984914,results/April51_blocks.csv,peak_timing_min,PG40,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,3,3,Peak time (min),Direct CNN,185.28,185.28312190260718,results/April51_blocks.csv,peak_timing_min,CNN,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,3,4,Peak time (min),Difference,−14.27,-14.274449202758017,results/April51_blocks.csv,peak_timing_min,delta,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,3,5,Peak time (min),95% range,"[−19.68, −5.52]",-19.676470588235283 | -5.524111519607848,results/April51_blocks.csv,peak_timing_min,lower | upper,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,4,2,Ramp (kW/15 min),PG-40,174.26,174.25540078101037,results/April51_blocks.csv,all_ramp_mae_kw,PG40,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,4,3,Ramp (kW/15 min),Direct CNN,169.04,169.03752912950347,results/April51_blocks.csv,all_ramp_mae_kw,CNN,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,4,4,Ramp (kW/15 min),Difference,5.22,5.21787165150692,results/April51_blocks.csv,all_ramp_mae_kw,delta,direct,source/april/april51_error_sums.csv,april51.replay,recalculated
+S8,4,5,Ramp (kW/15 min),95% range,"[2.93, 7.44]",2.9268619066195924 | 7.435087191851733,results/April51_blocks.csv,all_ramp_mae_kw,lower | upper,direct,source/april/april51_error_sums.csv,april51.replay,recalculated

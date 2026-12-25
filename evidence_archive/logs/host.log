@@ -1,0 +1,11 @@
+arch  seed backend  points   max_abs_pu  mean_abs_pu  time_jump_all  time_jump_strict  zeros_pct  torch_zeros_pct  day_zeros_pct  zero_mask_changes
+ PG8    42    host   19200 3.576279e-07 2.056117e-08              0                 0  52.661458        52.661458       0.000000                  0
+ GRU    42    host   19200 3.576279e-07 1.253352e-08              0                 0  53.239583        53.239583       0.658492                  0
+                 nrmse_pct  peak_ae_kw  ...     ramp_kw  positive_10_60
+fold  arm                               ...                            
+BR114 GRU_host   25.166755  264.591237  ...  128.015131       13.465372
+      GRU_torch  25.166755  264.591244  ...  128.015131       13.465372
+      PG8_host   26.027829  252.462123  ...  129.460277       27.485323
+      PG8_torch  26.027829  252.462123  ...  129.460277       27.485323
+
+[4 rows x 5 columns]

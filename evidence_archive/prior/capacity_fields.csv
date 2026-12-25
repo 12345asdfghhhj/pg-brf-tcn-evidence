@@ -1,0 +1,33 @@
+DUID,site,region,type,register_row,AC_nameplate_MW,packet_kW,delta_kW,n_issues,GA_reference_MW_not_used_as_denominator,REGISTEREDCAPACITY,MAXCAPACITY,SEMISCHEDULE_FLAG,EFFECTIVEDATE
+AVLSF1,Avonlie Solar Farm,NSW1,Solar PV - Single axis tracking,32,254.1,254100.0,0.0,27,245.0,254.0,190.0,Y,2024/06/03 00:00:00
+BANN1,Bannerton Solar Park,VIC1,Solar PV - Single axis tracking,58,100.0,100000.0,0.0,27,88.0,100.0,88.0,Y,2024/06/03 00:00:00
+BERYLSF1,Beryl Solar Farm,NSW1,Solar PV - Single axis tracking,103,98.4,98400.0,0.0,27,111.0,98.0,87.0,Y,2024/06/03 00:00:00
+BROKENH1,Broken Hill Solar Plant,NSW1,Solar PV - Fixed,182,53.0,53000.0,0.0,27,53.0,53.0,53.0,Y,2024/06/03 00:00:00
+CLARESF1,Clare Solar Farm,QLD1,Solar PV - Single axis tracking,286,110.4,110400.0,0.0,27,130.0,110.0,100.0,Y,2024/06/03 00:00:00
+CLERMSF1,Clermont Solar Farm,QLD1,Solar PV - Single axis tracking,294,92.5,92500.0,0.0,27,100.0,92.0,75.0,Y,2024/06/03 00:00:00
+CSPVPS1,Collinsville PV,QLD1,Solar PV - Fixed,308,42.5,42500.0,0.0,27,42.0,42.0,40.0,Y,2024/06/03 00:00:00
+DDSF1,Darling Downs Solar Farm,QLD1,Solar PV - Fixed,360,121.0,121000.0,0.0,27,110.0,121.0,108.0,Y,2024/06/03 00:00:00
+EDENVSF1,Edenvale Solar Park,QLD1,Solar PV - Single axis tracking,416,180.0,180000.0,0.0,27,204.0,180.0,146.0,Y,2024/06/03 00:00:00
+EMERASF1,Emerald Solar Park,QLD1,Solar PV - Single axis tracking,432,72.0,72000.0,0.0,27,68.0,88.0,72.0,Y,2024/06/03 00:00:00
+FINLYSF1,Finley Solar Farm,NSW1,Solar PV - Single axis tracking,450,162.36,162360.0,0.0,27,162.4,162.0,133.0,Y,2024/06/03 00:00:00
+GANNSF1,Gannawarra Solar Farm,VIC1,Solar PV - Single axis tracking,472,55.0,55000.0,0.0,27,50.0,55.0,50.0,Y,2024/06/03 00:00:00
+GNNDHSF1,Gunnedah Solar Farm,NSW1,Solar PV - Single axis tracking,561,110.0,110000.0,0.0,27,110.0,144.0,110.0,Y,2024/06/03 00:00:00
+HAMISF1,Hamilton Solar Farm,QLD1,Solar PV - Single axis tracking,592,57.5,57500.0,0.0,27,69.0,57.0,56.0,Y,2024/06/03 00:00:00
+KARSF1,Karadoc Solar Farm,VIC1,Solar PV - Single axis tracking,688,104.5,104500.0,0.0,27,112.0,104.0,90.0,Y,2024/06/03 00:00:00
+MANSLR1,Manildra Solar Farm,NSW1,Solar PV - Single axis tracking,817,50.0,50000.0,0.0,27,46.0,50.0,46.0,Y,2024/06/03 00:00:00
+METZSF1,Metz Solar Farm,NSW1,Solar PV - Single axis tracking,858,135.0,135000.0,0.0,27,115.0,135.0,115.0,Y,2024/06/03 00:00:00
+MOREESF1,Moree Solar Farm,NSW1,Solar PV - Single axis tracking,904,56.0,56000.0,0.0,27,60.0,57.0,56.0,Y,2024/06/03 00:00:00
+MOUSF1,Moura Solar Farm,QLD1,Solar PV - Single axis tracking,934,99.0,99000.0,0.0,27,110.0,99.0,82.0,Y,2024/06/03 00:00:00
+NEVERSF1,Nevertire Solar Farm,NSW1,Solar PV - Single axis tracking,981,104.64,104640.0,0.0,27,105.0,132.0,105.0,Y,2024/06/03 00:00:00
+NUMURSF1,Numurkah Solar Farm,VIC1,Solar PV - Single axis tracking,1003,101.08,101080.0,0.0,27,100.0,112.0,100.0,Y,2024/06/03 00:00:00
+NYNGAN1,Nyngan Solar Plant,NSW1,Solar PV - Fixed,1005,102.03,102030.0,0.0,27,102.0,102.0,102.0,Y,2024/06/03 00:00:00
+PARSF1,Parkes Solar Farm,NSW1,Solar PV - Single axis tracking,1033,49.5,49500.0,0.0,27,66.0,55.0,50.0,Y,2024/06/03 00:00:00
+RUGBYR1,Rugby Run Solar Farm,QLD1,Solar PV - Single axis tracking,1154,65.0,65000.0,0.0,27,65.0,83.0,65.0,Y,2024/06/03 00:00:00
+SRSF1,Susan River Solar Farm,QLD1,Solar PV - Single axis tracking,1261,85.26,85260.0,0.0,27,95.0,85.0,75.0,Y,2024/06/03 00:00:00
+SUNRSF1,Sunraysia Solar Farm,NSW1,Solar PV - Single axis tracking,1251,228.8,228800.0,0.0,27,200.0,228.0,200.0,Y,2024/06/03 00:00:00
+SUNTPSF1,Suntop Solar Farm,NSW1,Solar PV - Single axis tracking,1255,150.0,150000.0,0.0,27,150.0,175.0,150.0,Y,2024/06/03 00:00:00
+TBSF1,Tailem Bend - Solar,SA1,Solar PV - Fixed,1269,108.0,108000.0,0.0,27,95.0,108.0,95.0,Y,2024/06/03 00:00:00
+WEMENSF1,Wemen Solar Farm,VIC1,Solar PV - Single axis tracking,1447,97.5,97500.0,0.0,27,110.0,97.0,88.0,Y,2024/06/03 00:00:00
+WHITSF1,Whitsunday Solar Farm,QLD1,Solar PV - Single axis tracking,1466,57.5,57500.0,0.0,27,69.0,57.0,56.0,Y,2024/06/03 00:00:00
+WINTSF1,Winton Solar Farm,VIC1,Solar PV - Single axis tracking,1492,85.0,85000.0,0.0,27,106.0,107.0,85.0,Y,2024/06/03 00:00:00
+WSTWYSF1,West Wyalong Solar Farm,NSW1,Solar PV - Single axis tracking,1455,105.27,105270.0,0.0,27,107.0,105.0,90.0,Y,2024/06/03 00:00:00

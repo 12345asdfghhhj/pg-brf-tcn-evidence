@@ -1,0 +1,10 @@
+                       nrmse_pct  peak_ae_kw  peak_time_ae_min  day_ramp_pct
+arm                                                                         
+GRU_composite_old        25.5287    403.3775          213.8866       11.1812
+GRU_composite_quality    26.0917    386.4815          179.1495       11.3019
+PG8_composite_old        25.3304    428.4585          161.2727       10.4164
+PG8_composite_quality    25.7792    407.7119          153.2757       10.2733
+PG8_no_diff_old          25.3445    422.2820          161.4075       10.5138
+PG8_no_peak_old          25.1594    498.1899          161.0396       10.0843
+PG8_no_top4_old          25.1511    501.5836          158.3009       10.1689
+verified 18 archived predictions 2026-12-20T07:31:08.590136+00:00

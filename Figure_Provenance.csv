@@ -1,0 +1,18 @@
+﻿item,vsdx_file,pdf_file,summary,data_basis,print_size_in,embedded_raster_images,native_vsdx_shapes
+Figure 1,Fig01_PGBRF_TCN_Architecture.vsdx,Fig01_PGBRF_TCN_Architecture.pdf,Figure 1,Manuscript Section 2.2 and model definition in evidence_archive/frozen/field.py,12.6 x 10.9 in,0,2681
+Figure 2,Fig02_Reference_Mixing_Bounded_Projection.vsdx,Fig02_Reference_Mixing_Bounded_Projection.pdf,Figure 2,Archived origin 42000 tensors and trajectory example; model equations in Section 2.2,12.6 x 8.9 in,0,217
+Figure 3,Fig03_Causal_Information_Availability.vsdx,Fig03_Causal_Information_Availability.pdf,Figure 3,"Manuscript Section 3.1 (forecast origin 12:00 UTC, 2 h observation cutoff, u + 26 h label maturity)",12.6 x 7.8 in,0,139
+Figure 4,Fig04_Cohorts_Rolling_Transfer.vsdx,Fig04_Cohorts_Rolling_Transfer.pdf,Figure 4,Manuscript Section 3.1 cohort descriptions and Table S1; rolling folds from evidence_archive logs,12.6 x 8.5 in,0,162
+Figure 5,Fig05_Pearson_Reference_Correlation.vsdx,Fig05_Pearson_Reference_Correlation.pdf,Figure 5,"5,043 daylight quarter hours from 114 complete Brazilian origins (Figure 5 statistics)",12.6 x 6.8 in,0,271
+Figure 6,Fig06_SaoPaulo_April_Matched_CNN.vsdx,Fig06_SaoPaulo_April_Matched_CNN.pdf,Figure 6,114 complete Brazilian origins under matched comparison (Tables S3 and S4),12.6 x 8.0 in,0,278
+Figure 7,Fig07_Training_Histories_Archived.vsdx,Fig07_Training_Histories_Archived.pdf,Figure 7,"Archived batch loss histories for 5 seeds in training logs (2,016-origin refit, 25 epochs)",12.6 x 6.05 in,0,130
+Figure 8,Fig08_Composite_vs_Original_Objective.vsdx,Fig08_Composite_vs_Original_Objective.pdf,Figure 8,Composite vs original objective fixed-budget comparisons (Table S20),12.6 x 7.4 in,0,174
+Figure 9,Fig09_Rolling_Reference_Ablations.vsdx,Fig09_Rolling_Reference_Ablations.pdf,Figure 9,Rolling development ablations across 3 months x 3 seeds (Table S21),12.6 x 8.2 in,0,159
+Figure 10,Fig10_Original_Protocol_Multimetric.vsdx,Fig10_Original_Protocol_Multimetric.pdf,Figure 10,Original-protocol comparisons on 114 Brazilian origins (Tables S19-S20 family),12.6 x 5.82 in,0,223
+Figure 11,Fig11_SharedHistory_79_Origins.vsdx,Fig11_SharedHistory_79_Origins.pdf,Figure 11,Common previous-day history subset of 79 Brazilian origins at nine plants (Table S4 and Table S23),12.6 x 8.12 in,0,221
+Figure 12,Fig12_ESP32S3_Deployment_Parity.vsdx,Fig12_ESP32S3_Deployment_Parity.pdf,Figure 12,"ESP32-S3 timing and parity logs in evidence_archive/hardware and Table S10, Table S11, Table S12",12.6 x 8.6 in,1,248
+Figure 13,Fig13_Workstation_CPU_Latency.vsdx,Fig13_Workstation_CPU_Latency.pdf,Figure 13,"Single-thread workstation CPU timing sessions A, B and C (Table S10)",12.6 x 6.6 in,0,143
+Figure 14,Fig14_Australia_Clock_Transfer.vsdx,Fig14_Australia_Clock_Transfer.pdf,Figure 14,"Australia AU864 32-plant original vs clock-corrected grids (Table S7, Table S25 and Section S7)",12.6 x 7.8 in,0,152
+Figure 15,Fig15_Brazilian_Label_Restoration.vsdx,Fig15_Brazilian_Label_Restoration.pdf,Figure 15,"Post hoc label-screening sensitivity on AU864 and false-zero audit (Table S26, Sections S11-S12, false_zero_index.csv)",12.6 x 12.6 in,0,282
+Figure 16,Fig16_Australia_32Plant_Paired_Deltas.vsdx,Fig16_Australia_32Plant_Paired_Deltas.pdf,Figure 16,Paired plant-level peak MAE changes across 32 Australian plants (AU864 fold of results CSVs),12.6 x 7.6 in,0,277
+Graphical Abstract,Graphical_Abstract_PG-BRF-TCN.vsdx,Graphical_Abstract_PG-BRF-TCN.pdf,Graphical Abstract,Graphical summary of the manuscript Sections 1-5 (does not occupy a main-text figure number),13.2 x 5.2 in,0,1764

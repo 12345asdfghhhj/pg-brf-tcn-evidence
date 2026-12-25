@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-20T07:28:32.918691+00:00",
+  "python": "3.11.0",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "hashes": {
+    "policy.txt": "5e6dcc00b0616c3d8c09510f4e0a46a1bdd68be132301f7fd5870fe46d013859",
+    "source_windows.csv": "62071994173b19dca5e65e4c798503156392eb4b8c38d046678f36db45ce38f3",
+    "point_audit.csv": "a526e40ec7743683a7eda737d180672d472830d6801ca1216d6910c4cd8c4950",
+    "training_hashes.csv": "6b27067261f2dd2cfde80256d200d4e8ade8a7aeeef536c90c907e45d9ec5368",
+    "train.npz": "da25392cb47ea976170f9543f6c94fa7c95f3bc1047eb68d224ac8182e546c35",
+    "data.py": "bab668c7f1919d06dc37c6899b4136345bb9b5da35cd27abb525d479a1115083",
+    "cross_loss_v2.py": "d17f6dec689d2f85f9e4b52f1a581413d1394f6049ec0bb0bcb34e0935b5c17e",
+    "field.py": "01311c599b1903ca800ae160581835392d8dac851207d5177dba6e7333f24797",
+    "r2_gru.py": "4845dea86c843f03bb819159449e7d0a29155e341ecd82f84b721d9f37485447"
+  }
+}

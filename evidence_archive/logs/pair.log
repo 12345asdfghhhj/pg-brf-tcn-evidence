@@ -1,0 +1,23 @@
+ fold                   arm  positive_pairs  zero  under_1pct  under_5pct  under_10pct  median_pred_pu   bias_pct
+AU864   PG8_composite_broad            4065     0           0           0           12        0.683728 -12.293253
+AU864     PG8_composite_old            4065  1033        1167        1719         2301        0.074875 -67.201822
+AU864 PG8_composite_quality            4065     0           0           0           12        0.684568 -12.242996
+cohort             reference        metric    delta    lower    upper  valid_draws  p_exact_week_swap
+ AU864 GRU_composite_quality     nrmse_pct   1.5119   0.5770   2.3301         4000             0.0312
+ AU864 GRU_composite_quality      peak_pct  -3.1273  -3.9176  -2.2977         4000             0.0312
+ AU864 GRU_composite_quality peak_time_min   6.7257  -1.8638  15.8266         4000             0.3125
+ AU864     PG8_composite_old     nrmse_pct -14.5968 -15.9762 -13.1484         4000             0.0312
+ AU864     PG8_composite_old      peak_pct -45.1135 -48.4113 -42.0040         4000             0.0312
+ AU864     PG8_composite_old peak_time_min -26.1806 -51.5476  -0.8685         4000             0.1250
+ BR114 GRU_composite_quality     nrmse_pct   0.1739  -0.8164   0.6280         3987             1.0000
+ BR114 GRU_composite_quality      peak_pct  -0.5126  -2.0018   0.7821         3987             0.7500
+ BR114 GRU_composite_quality peak_time_min -20.2124 -31.5819 -15.1842         3987             0.2500
+ BR114     PG8_composite_old     nrmse_pct  -2.2904  -4.8299  -0.4192         3987             0.2500
+ BR114     PG8_composite_old      peak_pct  -1.5449  -6.2526   2.1211         3987             0.7500
+ BR114     PG8_composite_old peak_time_min  -4.0189 -21.0176   7.5131         3987             1.0000
+  BR79 GRU_composite_quality     nrmse_pct   0.3068  -0.4595   0.8835         3264             0.7500
+  BR79 GRU_composite_quality      peak_pct  -0.0536  -3.3577   2.6318         3264             1.0000
+  BR79 GRU_composite_quality peak_time_min -15.1681 -20.2638 -10.2395         3264             0.2500
+  BR79     PG8_composite_old     nrmse_pct  -1.1634  -2.3063  -0.2147         3264             0.2500
+  BR79     PG8_composite_old      peak_pct   1.4641  -1.4557   3.4756         3264             1.0000
+  BR79     PG8_composite_old peak_time_min   4.9275   0.0416   8.8843         3264             0.2500

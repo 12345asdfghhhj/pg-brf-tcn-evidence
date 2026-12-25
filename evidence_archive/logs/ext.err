@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\wind3\pg_pc_close_20261220\scripts\score.py", line 95, in <module>
+    else:extra()
+         ^^^^^^^
+  File "D:\wind3\pg_pc_close_20261220\scripts\score.py", line 71, in extra
+    print(tag,stamp(),flush=True);pred=predict(inp);np.savez_compressed(O/(tag+'_predictions.npz'),rows=target['rows'],**{k:v[ix] for k,v in pred.items()})
+                                       ^^^^^^^^^^^^
+  File "D:\wind3\pg_pc_close_20261220\scripts\score.py", line 62, in predict
+    args=prep(ds,model)
+         ^^^^^^^^^^^^^^
+TypeError: prep() takes 0 positional arguments but 2 were given

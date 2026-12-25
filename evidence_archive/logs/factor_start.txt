@@ -1,0 +1,9 @@
+
+Algorithm : SHA256
+Hash      : 4420AE8376727C178875BACB813FCDE04116CC1B56FC8F23158A4E87CE99DEAF
+Path      : D:\wind3\pg_pc_close_20261220\factor_policy.txt
+
+Algorithm : SHA256
+Hash      : D24DD882CEFB7A6264B880028D93BEB2279881ED736CCA24713C8504D4FB4974
+Path      : D:\wind3\pg_pc_close_20261220\scripts\isolate.py
+

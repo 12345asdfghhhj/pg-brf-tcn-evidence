@@ -1,0 +1,51 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+  "python": "3.11.0",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "thread": 1,
+  "interop": 1,
+  "seed": 42,
+  "batch": 1,
+  "warmups": 12,
+  "orders": [
+    [
+      "PG8",
+      "GRU",
+      "PG40"
+    ],
+    [
+      "PG8",
+      "PG40",
+      "GRU"
+    ],
+    [
+      "GRU",
+      "PG8",
+      "PG40"
+    ],
+    [
+      "GRU",
+      "PG40",
+      "PG8"
+    ],
+    [
+      "PG40",
+      "PG8",
+      "GRU"
+    ],
+    [
+      "PG40",
+      "GRU",
+      "PG8"
+    ]
+  ],
+  "model_hash": {
+    "PG8": "30c9a55360f43df50f651fffc74544ece0776c55fbb48c09b79461733fcfd052",
+    "GRU": "d484bebfe91ec6b32c878c7e20133e261302c6317b6beefa0a7ac990d6e7d374",
+    "PG40": "95df8a207b04dcd3af7da9497877d605e60da5650e841f8593a800c3ebd35a92"
+  },
+  "utc_offset_start": "2026-12-20T10:36:25+08:00",
+  "script_sha": "c15e81cc69f37e813083965e4273314e5ab916c07321cc882fb1890176a381de",
+  "spec_sha": "a7cb794345e4747c64d056fce05d2b39f79d0c997b6d9eef61e07aba198ec520"
+}

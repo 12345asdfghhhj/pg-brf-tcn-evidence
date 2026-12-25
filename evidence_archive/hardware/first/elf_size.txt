@@ -1,0 +1,21 @@
+D:\wind3\pg_pc_close_20261220\private\idf\pg_frozen.elf  :
+section                  size         addr
+.rtc.text                   0   1611653120
+.rtc.force_fast             0   1611653120
+.rtc_noinit                 0   1342177280
+.rtc.force_slow             0   1342177280
+.rtc_reserved              24   1611661288
+.iram0.vectors           1027   1077362688
+.iram0.text             52319   1077363716
+.dram0.dummy            37120   1070104576
+.dram0.data             11060   1070141696
+.noinit                     0   1070152756
+.dram0.bss              36296   1070152760
+.flash.text             68208   1107296288
+.flash_rodata_dummy    131072   1006632992
+.flash.appdesc            256   1006764064
+.flash.rodata         1753400   1006764320
+.ext_ram.dummy        1900512   1006632992
+.iram0.text_end           157   1077416035
+.iram0.data                 0   1077416192
+.iram0.bss                  0   1077416192

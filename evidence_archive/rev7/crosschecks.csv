@@ -1,0 +1,8 @@
+file,max_delta_vs_archive
+00_Table3,0.0
+01_loss,0.0
+02_persistence,0.0
+04_drop_curve,0.0
+05_uniform,0.0
+09_rolling_gru,0.0
+06_external,0.0

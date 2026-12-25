@@ -1,0 +1,2 @@
+n_sites,origins,issued_dates,days_total,missing_dates,min_MW,max_MW,daylight_steps,direct_lag,fallback,fallback_day,dispatch_points,weather_cells,negative_cells,earliest_negative,unavailable_channels,margin_h,BR_fallback_day,BR_lag_changed_day
+32,864,27,42,15,42.5,254.1,39883,76896,6048,0,82944,165888,10370,-0.18,4,7.990833333333334,553,553

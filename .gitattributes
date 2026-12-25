@@ -1,0 +1,3 @@
+# Preserve byte-identical files (including CRLF text files sealed by SHA256SUMS.txt).
+# Never convert line endings on commit or checkout on any OS.
+* -text

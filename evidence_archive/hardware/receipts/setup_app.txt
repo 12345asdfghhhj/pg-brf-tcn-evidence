@@ -1,0 +1,68 @@
+esptool.py v4.11.0
+Serial port COM18
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: [omitted]
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 1500000
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00200000 to 0x003ccfff...
+Compressed 1886384 bytes to 775454...
+Writing at 0x00200000... (2 %)
+Writing at 0x00207c92... (4 %)
+Writing at 0x0020c106... (6 %)
+Writing at 0x00212e00... (8 %)
+Writing at 0x0021d5b8... (10 %)
+Writing at 0x00227c70... (12 %)
+Writing at 0x00232327... (14 %)
+Writing at 0x0023c00b... (16 %)
+Writing at 0x0024698d... (18 %)
+Writing at 0x00251284... (20 %)
+Writing at 0x0025b7b0... (22 %)
+Writing at 0x002652f2... (25 %)
+Writing at 0x0026f999... (27 %)
+Writing at 0x0027a4d3... (29 %)
+Writing at 0x00284b8c... (31 %)
+Writing at 0x0028e7b4... (33 %)
+Writing at 0x00298df2... (35 %)
+Writing at 0x002a3308... (37 %)
+Writing at 0x002ad96b... (39 %)
+Writing at 0x002b7848... (41 %)
+Writing at 0x002c1f00... (43 %)
+Writing at 0x002cc7d1... (45 %)
+Writing at 0x002d706c... (47 %)
+Writing at 0x002e0dfe... (50 %)
+Writing at 0x002eb304... (52 %)
+Writing at 0x002f57ef... (54 %)
+Writing at 0x003001a2... (56 %)
+Writing at 0x0030d36c... (58 %)
+Writing at 0x0031995a... (60 %)
+Writing at 0x00324f3c... (62 %)
+Writing at 0x00330717... (64 %)
+Writing at 0x0033ad92... (66 %)
+Writing at 0x00345321... (68 %)
+Writing at 0x0034f837... (70 %)
+Writing at 0x003599a3... (72 %)
+Writing at 0x00363e0c... (75 %)
+Writing at 0x0036e2fe... (77 %)
+Writing at 0x0037883c... (79 %)
+Writing at 0x00382860... (81 %)
+Writing at 0x0038c983... (83 %)
+Writing at 0x00396d03... (85 %)
+Writing at 0x003a0fb3... (87 %)
+Writing at 0x003ab1d6... (89 %)
+Writing at 0x003b31db... (91 %)
+Writing at 0x003b8c28... (93 %)
+Writing at 0x003bf111... (95 %)
+Writing at 0x003c4a3e... (97 %)
+Writing at 0x003ca638... (100 %)
+Wrote 1886384 bytes (775454 compressed) at 0x00200000 in 14.1 seconds (effective 1066.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Staying in bootloader.

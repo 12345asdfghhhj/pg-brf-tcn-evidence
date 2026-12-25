@@ -1,0 +1,5 @@
+type,seed_origins,unique_origins,PG8_pooled_min,GRU_pooled_min,delta_contribution_min_macro
+same,529,106,101.20037807183365,128.8468809073724,-28.216035753462226
+only GRU across,0,0,,,0.0
+only PG8 across,0,0,,,0.0
+both across,41,9,1239.1463414634147,1297.6829268292684,-3.6269683257918555
